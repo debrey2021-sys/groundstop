@@ -1,14 +1,13 @@
 {
- "fetchedAt": "2026-11-29T01:51:26.739Z",
+ "fetchedAt": "2026-11-29T09:30:53.990Z",
  "airports": {
-  "SFO": {
-   "groundDelay": {
-    "reason": "other",
-    "avgMin": 67,
-    "maxMin": 168,
-    "end": "2026-11-29T06:59:00Z"
+  "LGA": {
+   "closure": {
+    "text": "!LGA 11/452 LGA AD AP CLSD EXC HEL 30MIN \rPPR 718-533-3700 2611290604-2611291100",
+    "start": "2026-11-29T06:04:00Z",
+    "end": "2026-11-29T11:00:00Z"
    },
-   "name": "San Francisco International"
+   "name": "La Guardia"
   }
  }
 }
