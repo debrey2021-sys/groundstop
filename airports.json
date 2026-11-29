@@ -1,17 +1,11 @@
 {
- "fetchedAt": "2026-11-29T18:10:07.465Z",
+ "fetchedAt": "2026-11-29T18:13:39.552Z",
  "airports": {
   "APF": {
    "departureDelay": {
     "reason": "VOL:GROUNDSTOP/TMI PER ZJX",
     "min": "3 hours and 46 minutes",
     "max": "4 hours",
-    "trend": "increasing"
-   },
-   "arrivalDelay": {
-    "reason": "ZMA / WX:Thunderstorms",
-    "min": "31 minutes",
-    "max": "45 minutes",
     "trend": "increasing"
    },
    "name": "Naples Muni"
