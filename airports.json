@@ -1,4 +1,14 @@
 {
- "fetchedAt": "2026-11-28T20:57:01.860Z",
- "airports": {}
+ "fetchedAt": "2026-11-29T01:51:26.739Z",
+ "airports": {
+  "SFO": {
+   "groundDelay": {
+    "reason": "other",
+    "avgMin": 67,
+    "maxMin": 168,
+    "end": "2026-11-29T06:59:00Z"
+   },
+   "name": "San Francisco International"
+  }
+ }
 }
