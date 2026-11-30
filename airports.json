@@ -1,13 +1,32 @@
 {
- "fetchedAt": "2026-11-30T08:00:09.309Z",
+ "fetchedAt": "2026-11-30T21:01:59.270Z",
  "airports": {
   "LGA": {
-   "closure": {
-    "text": "!LGA 11/458 LGA AD AP CLSD EXC HEL 30MIN \rPPR 718-533-3700 2611300701-2611301100",
-    "start": "2026-11-30T07:01:00Z",
-    "end": "2026-11-30T11:00:00Z"
+   "departureDelay": {
+    "reason": "WX:Wind",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
    },
    "name": "La Guardia"
+  },
+  "SAN": {
+   "departureDelay": {
+    "reason": "VOL:Compacted Demand",
+    "min": "31 minutes",
+    "max": "45 minutes",
+    "trend": "increasing"
+   },
+   "name": "San Diego-Lindbergh Field"
+  },
+  "SFO": {
+   "groundDelay": {
+    "reason": "low ceilings",
+    "avgMin": 54,
+    "maxMin": 228,
+    "end": "2026-12-01T07:59:00Z"
+   },
+   "name": "San Francisco International"
   }
  }
 }
