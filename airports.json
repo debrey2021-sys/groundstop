@@ -1,95 +1,13 @@
 {
- "fetchedAt": "2026-11-30T00:06:10.661Z",
+ "fetchedAt": "2026-11-30T08:00:09.309Z",
  "airports": {
-  "APF": {
-   "departureDelay": {
-    "reason": "VOL:GROUNDSTOP/TMI PER ZJX",
-    "min": "2 hours and 1 minute",
-    "max": "2 hours and 15 minutes",
-    "trend": "increasing"
+  "LGA": {
+   "closure": {
+    "text": "!LGA 11/458 LGA AD AP CLSD EXC HEL 30MIN \rPPR 718-533-3700 2611300701-2611301100",
+    "start": "2026-11-30T07:01:00Z",
+    "end": "2026-11-30T11:00:00Z"
    },
-   "name": "Naples Muni"
-  },
-  "EWR": {
-   "groundDelay": {
-    "reason": "airport volume",
-    "avgMin": 71,
-    "maxMin": 153,
-    "end": "2026-11-30T03:59:00Z"
-   },
-   "name": "Newark International"
-  },
-  "FMY": {
-   "departureDelay": {
-    "reason": "VOL:VOLUME",
-    "min": "15 minutes",
-    "max": "29 minutes",
-    "trend": "decreasing"
-   },
-   "name": "Page Field"
-  },
-  "HPN": {
-   "groundDelay": {
-    "reason": "airport volume",
-    "avgMin": 152,
-    "maxMin": 279,
-    "end": "2026-11-30T03:59:00Z"
-   },
-   "name": "Westchester Co"
-  },
-  "MIA": {
-   "departureDelay": {
-    "reason": "TM Initiatives:MIT:VOL",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
-   },
-   "name": "Miami International"
-  },
-  "RSW": {
-   "departureDelay": {
-    "reason": "VOL:GROUNDSTOP/MIT PER ZJX",
-    "min": "45 minutes",
-    "max": "59 minutes",
-    "trend": "decreasing"
-   },
-   "name": "Southwest Florida International"
-  },
-  "SFO": {
-   "departureDelay": {
-    "reason": "WX:Wind",
-    "min": "31 minutes",
-    "max": "45 minutes",
-    "trend": "increasing"
-   },
-   "name": "San Francisco International"
-  },
-  "SRQ": {
-   "departureDelay": {
-    "reason": "VOL:Compacted Demand",
-    "min": "1 hour and 1 minute",
-    "max": "1 hour and 15 minutes",
-    "trend": "increasing"
-   },
-   "name": "Sarasota-Bradenton International"
-  },
-  "SUA": {
-   "departureDelay": {
-    "reason": "VOL:ZJX GROUNDSTOP",
-    "min": "45 minutes",
-    "max": "59 minutes",
-    "trend": "decreasing"
-   },
-   "name": "Witham Field"
-  },
-  "TPA": {
-   "departureDelay": {
-    "reason": "VOL:Compacted Demand",
-    "min": "31 minutes",
-    "max": "45 minutes",
-    "trend": "increasing"
-   },
-   "name": "Tampa International"
+   "name": "La Guardia"
   }
  }
 }
