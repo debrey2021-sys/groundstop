@@ -1,32 +1,21 @@
 {
- "fetchedAt": "2026-11-30T21:01:59.270Z",
+ "fetchedAt": "2026-12-01T09:50:50.846Z",
  "airports": {
-  "LGA": {
-   "departureDelay": {
-    "reason": "WX:Wind",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
+  "PNS": {
+   "closure": {
+    "text": "!PNS 11/086 PNS AD AP CLSD EXC HEL OPS 2612010600-2612011100",
+    "start": "2026-12-01T06:00:00Z",
+    "end": "2026-12-01T11:00:00Z"
    },
-   "name": "La Guardia"
+   "name": "Pensacola Regional"
   },
-  "SAN": {
-   "departureDelay": {
-    "reason": "VOL:Compacted Demand",
-    "min": "31 minutes",
-    "max": "45 minutes",
-    "trend": "increasing"
+  "PVD": {
+   "closure": {
+    "text": "!PVD 12/001 PVD AD AP CLSD EXC HEL 2612010900-2612011000",
+    "start": "2026-12-01T09:00:00Z",
+    "end": "2026-12-01T10:00:00Z"
    },
-   "name": "San Diego-Lindbergh Field"
-  },
-  "SFO": {
-   "groundDelay": {
-    "reason": "low ceilings",
-    "avgMin": 54,
-    "maxMin": 228,
-    "end": "2026-12-01T07:59:00Z"
-   },
-   "name": "San Francisco International"
+   "name": "Theodore Francis Green State"
   }
  }
 }
