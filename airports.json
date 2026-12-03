@@ -1,13 +1,29 @@
 {
- "fetchedAt": "2026-12-02T07:19:49.314Z",
+ "fetchedAt": "2026-12-03T09:12:27.691Z",
  "airports": {
+  "LGA": {
+   "closure": {
+    "text": "!LGA 12/026 LGA AD AP CLSD EXC HEL 30MIN \rPPR 718-533-3700 2612030705-2612031100",
+    "start": "2026-12-03T07:05:00Z",
+    "end": "2026-12-03T11:00:00Z"
+   },
+   "name": "La Guardia"
+  },
   "PNS": {
    "closure": {
-    "text": "!PNS 11/094 PNS AD AP CLSD EXC HEL OPS 2612020600-2612021100",
-    "start": "2026-12-02T06:00:00Z",
-    "end": "2026-12-02T11:00:00Z"
+    "text": "!PNS 11/096 PNS AD AP CLSD EXC HEL OPS 2612030600-2612031100",
+    "start": "2026-12-03T06:00:00Z",
+    "end": "2026-12-03T11:00:00Z"
    },
    "name": "Pensacola Regional"
+  },
+  "SNA": {
+   "closure": {
+    "text": "!SNA 12/004 SNA AD AP CLSD DLY 0730-1415 2612030730-2612051415",
+    "start": "2026-12-03T07:30:00Z",
+    "end": "2026-12-05T14:15:00Z"
+   },
+   "name": "John Wayne Airport-Orange County"
   }
  }
 }
