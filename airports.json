@@ -1,19 +1,19 @@
 {
- "fetchedAt": "2026-12-03T09:12:27.691Z",
+ "fetchedAt": "2026-12-04T06:57:59.165Z",
  "airports": {
   "LGA": {
    "closure": {
-    "text": "!LGA 12/026 LGA AD AP CLSD EXC HEL 30MIN \rPPR 718-533-3700 2612030705-2612031100",
-    "start": "2026-12-03T07:05:00Z",
-    "end": "2026-12-03T11:00:00Z"
+    "text": "!LGA 12/054 LGA AD AP CLSD EXC HEL 30MIN \rPPR 718-533-3700 2612040614-2612041100",
+    "start": "2026-12-04T06:14:00Z",
+    "end": "2026-12-04T11:00:00Z"
    },
    "name": "La Guardia"
   },
   "PNS": {
    "closure": {
-    "text": "!PNS 11/096 PNS AD AP CLSD EXC HEL OPS 2612030600-2612031100",
-    "start": "2026-12-03T06:00:00Z",
-    "end": "2026-12-03T11:00:00Z"
+    "text": "!PNS 11/097 PNS AD AP CLSD EXC HEL OPS 2612040600-2612041100",
+    "start": "2026-12-04T06:00:00Z",
+    "end": "2026-12-04T11:00:00Z"
    },
    "name": "Pensacola Regional"
   },
