@@ -1,14 +1,17 @@
 {
- "fetchedAt": "2026-12-04T15:41:25.252Z",
+ "fetchedAt": "2026-12-04T22:44:27.777Z",
  "airports": {
-  "ATL": {
-   "departureDelay": {
-    "reason": "WX:Low Ceilings",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
+  "MKE": {
+   "groundStop": {
+    "reason": "equipment outage",
+    "end": "2026-12-04T23:00:00Z"
    },
-   "name": "Hartsfield-Jackson Atlanta International"
+   "closure": {
+    "text": "!MKE 12/050 MKE AD AP CLSD 2612042219-2612042317",
+    "start": "2026-12-04T22:19:00Z",
+    "end": "2026-12-04T23:17:00Z"
+   },
+   "name": "General Mitchell International"
   },
   "SNA": {
    "closure": {
