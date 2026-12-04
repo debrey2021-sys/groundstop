@@ -1,18 +1,6 @@
 {
- "fetchedAt": "2026-12-04T22:44:27.777Z",
+ "fetchedAt": "2026-12-04T22:46:49.508Z",
  "airports": {
-  "MKE": {
-   "groundStop": {
-    "reason": "equipment outage",
-    "end": "2026-12-04T23:00:00Z"
-   },
-   "closure": {
-    "text": "!MKE 12/050 MKE AD AP CLSD 2612042219-2612042317",
-    "start": "2026-12-04T22:19:00Z",
-    "end": "2026-12-04T23:17:00Z"
-   },
-   "name": "General Mitchell International"
-  },
   "SNA": {
    "closure": {
     "text": "!SNA 12/004 SNA AD AP CLSD DLY 0730-1415 2612030730-2612051415",
