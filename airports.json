@@ -1,13 +1,14 @@
 {
- "fetchedAt": "2026-12-05T12:42:15.860Z",
+ "fetchedAt": "2026-12-05T20:55:23.563Z",
  "airports": {
-  "SNA": {
-   "closure": {
-    "text": "!SNA 12/004 SNA AD AP CLSD DLY 0730-1415 2612030730-2612051415",
-    "start": "2026-12-03T07:30:00Z",
-    "end": "2026-12-05T14:15:00Z"
+  "RSW": {
+   "departureDelay": {
+    "reason": "TM Initiatives:MIT:VOL",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
    },
-   "name": "John Wayne Airport-Orange County"
+   "name": "Southwest Florida International"
   }
  }
 }
