@@ -1,14 +1,4 @@
 {
- "fetchedAt": "2026-12-05T20:55:23.563Z",
- "airports": {
-  "RSW": {
-   "departureDelay": {
-    "reason": "TM Initiatives:MIT:VOL",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
-   },
-   "name": "Southwest Florida International"
-  }
- }
+ "fetchedAt": "2026-12-06T01:59:16.490Z",
+ "airports": {}
 }
