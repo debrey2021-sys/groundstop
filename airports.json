@@ -1,13 +1,50 @@
 {
- "fetchedAt": "2026-12-06T10:02:15.582Z",
+ "fetchedAt": "2026-12-06T18:39:14.610Z",
  "airports": {
+  "OPF": {
+   "departureDelay": {
+    "reason": "VOL:Volume",
+    "min": "30 minutes",
+    "max": "44 minutes",
+    "trend": "decreasing"
+   },
+   "name": "Miami-Opa Locka Executive Airport"
+  },
   "SAN": {
-   "closure": {
-    "text": "!SAN 11/120 SAN AD AP CLSD 2612060900-2612061400",
-    "start": "2026-12-06T09:00:00Z",
-    "end": "2026-12-06T14:00:00Z"
+   "groundDelay": {
+    "reason": "airport volume",
+    "avgMin": 36,
+    "maxMin": 72,
+    "end": "2026-12-06T22:59:00Z"
    },
    "name": "San Diego-Lindbergh Field"
+  },
+  "SEA": {
+   "departureDelay": {
+    "reason": "WX:Fog",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
+   },
+   "name": "Seattle-Tacoma International"
+  },
+  "TEB": {
+   "departureDelay": {
+    "reason": "VOL:Compacted Demand",
+    "min": "1 hour and 31 minutes",
+    "max": "1 hour and 45 minutes",
+    "trend": "increasing"
+   },
+   "name": "Teterboro"
+  },
+  "YVR": {
+   "groundDelay": {
+    "reason": "other",
+    "avgMin": 14,
+    "maxMin": 50,
+    "end": "2026-12-06T20:59:00Z"
+   },
+   "name": "Vancouver International Airport"
   }
  }
 }
