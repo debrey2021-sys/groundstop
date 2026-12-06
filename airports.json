@@ -1,4 +1,13 @@
 {
- "fetchedAt": "2026-12-06T01:59:16.490Z",
- "airports": {}
+ "fetchedAt": "2026-12-06T10:02:15.582Z",
+ "airports": {
+  "SAN": {
+   "closure": {
+    "text": "!SAN 11/120 SAN AD AP CLSD 2612060900-2612061400",
+    "start": "2026-12-06T09:00:00Z",
+    "end": "2026-12-06T14:00:00Z"
+   },
+   "name": "San Diego-Lindbergh Field"
+  }
+ }
 }
