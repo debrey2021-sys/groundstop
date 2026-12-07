@@ -1,50 +1,63 @@
 {
- "fetchedAt": "2026-12-06T18:39:14.610Z",
+ "fetchedAt": "2026-12-07T00:38:14.575Z",
  "airports": {
-  "OPF": {
-   "departureDelay": {
-    "reason": "VOL:Volume",
-    "min": "30 minutes",
-    "max": "44 minutes",
-    "trend": "decreasing"
+  "ATL": {
+   "groundStop": {
+    "reason": "thunderstorms",
+    "end": "2026-12-07T01:15:00Z"
    },
-   "name": "Miami-Opa Locka Executive Airport"
-  },
-  "SAN": {
-   "groundDelay": {
-    "reason": "airport volume",
-    "avgMin": 36,
-    "maxMin": 72,
-    "end": "2026-12-06T22:59:00Z"
-   },
-   "name": "San Diego-Lindbergh Field"
-  },
-  "SEA": {
    "departureDelay": {
-    "reason": "WX:Fog",
+    "reason": "WX:Thunderstorms",
+    "min": "2 hours and 1 minute",
+    "max": "2 hours and 15 minutes",
+    "trend": "increasing"
+   },
+   "name": "Hartsfield-Jackson Atlanta International"
+  },
+  "JFK": {
+   "departureDelay": {
+    "reason": "TM Initiatives:MIT:VOL",
     "min": "16 minutes",
     "max": "30 minutes",
     "trend": "increasing"
    },
-   "name": "Seattle-Tacoma International"
+   "name": "John F Kennedy International"
+  },
+  "ORD": {
+   "departureDelay": {
+    "reason": "WX:Low Ceilings",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
+   },
+   "name": "Chicago OHare International"
+  },
+  "SFO": {
+   "groundDelay": {
+    "reason": "other",
+    "avgMin": 55,
+    "maxMin": 111,
+    "end": "2026-12-07T07:00:00Z"
+   },
+   "name": "San Francisco International"
   },
   "TEB": {
    "departureDelay": {
     "reason": "VOL:Compacted Demand",
-    "min": "1 hour and 31 minutes",
-    "max": "1 hour and 45 minutes",
+    "min": "1 hour and 16 minutes",
+    "max": "1 hour and 30 minutes",
     "trend": "increasing"
    },
    "name": "Teterboro"
   },
-  "YVR": {
+  "YYZ": {
    "groundDelay": {
-    "reason": "other",
-    "avgMin": 14,
-    "maxMin": 50,
-    "end": "2026-12-06T20:59:00Z"
+    "reason": "wind",
+    "avgMin": 70,
+    "maxMin": 181,
+    "end": "2026-12-07T04:59:00Z"
    },
-   "name": "Vancouver International Airport"
+   "name": "Toronto Pearson International Airport"
   }
  }
 }
