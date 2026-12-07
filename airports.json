@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-07T00:38:14.575Z",
+ "fetchedAt": "2026-12-07T00:40:36.389Z",
  "airports": {
   "ATL": {
    "groundStop": {
@@ -44,8 +44,8 @@
   "TEB": {
    "departureDelay": {
     "reason": "VOL:Compacted Demand",
-    "min": "1 hour and 16 minutes",
-    "max": "1 hour and 30 minutes",
+    "min": "2 hours and 16 minutes",
+    "max": "2 hours and 30 minutes",
     "trend": "increasing"
    },
    "name": "Teterboro"
