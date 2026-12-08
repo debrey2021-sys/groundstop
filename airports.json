@@ -1,56 +1,13 @@
 {
- "fetchedAt": "2026-12-07T22:19:05.261Z",
+ "fetchedAt": "2026-12-08T07:45:31.266Z",
  "airports": {
-  "BOS": {
-   "groundDelay": {
-    "reason": "wind",
-    "avgMin": 67,
-    "maxMin": 157,
-    "end": "2026-12-08T04:59:00Z"
+  "SNA": {
+   "closure": {
+    "text": "!SNA 12/024 SNA AD AP CLSD DLY 0730-1415 2612080730-2612121415",
+    "start": "2026-12-08T07:30:00Z",
+    "end": "2026-12-12T14:15:00Z"
    },
-   "name": "General Edward Lawrence Logan International"
-  },
-  "EWR": {
-   "groundDelay": {
-    "reason": "wind",
-    "avgMin": 38,
-    "maxMin": 84,
-    "end": "2026-12-08T01:59:00Z"
-   },
-   "name": "Newark International"
-  },
-  "IAD": {
-   "departureDelay": {
-    "reason": "WX:Wind",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
-   },
-   "name": "Washington Dulles International"
-  },
-  "LAS": {
-   "departureDelay": {
-    "reason": "TM Initiatives:MIT:STAFFING",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
-   },
-   "name": "Harry Reid International"
-  },
-  "LGA": {
-   "groundDelay": {
-    "reason": "wind",
-    "avgMin": 131,
-    "maxMin": 369,
-    "end": "2026-12-08T05:59:00Z"
-   },
-   "departureDelay": {
-    "reason": "WX:Wind",
-    "min": "30 minutes",
-    "max": "44 minutes",
-    "trend": "decreasing"
-   },
-   "name": "La Guardia"
+   "name": "John Wayne Airport-Orange County"
   }
  }
 }
