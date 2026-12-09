@@ -1,6 +1,15 @@
 {
- "fetchedAt": "2026-12-09T04:20:33.344Z",
+ "fetchedAt": "2026-12-09T18:04:06.133Z",
  "airports": {
+  "SAN": {
+   "departureDelay": {
+    "reason": "VOL:Compacted Demand",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
+   },
+   "name": "San Diego-Lindbergh Field"
+  },
   "SNA": {
    "closure": {
     "text": "!SNA 12/024 SNA AD AP CLSD DLY 0730-1415 2612080730-2612121415",
