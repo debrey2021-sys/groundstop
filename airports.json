@@ -1,14 +1,13 @@
 {
- "fetchedAt": "2026-12-09T18:04:06.133Z",
+ "fetchedAt": "2026-12-10T07:32:21.091Z",
  "airports": {
-  "SAN": {
-   "departureDelay": {
-    "reason": "VOL:Compacted Demand",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
+  "PNS": {
+   "closure": {
+    "text": "!PNS 12/020 PNS AD AP CLSD EXC HEL OPS 2612100600-2612101100",
+    "start": "2026-12-10T06:00:00Z",
+    "end": "2026-12-10T11:00:00Z"
    },
-   "name": "San Diego-Lindbergh Field"
+   "name": "Pensacola Regional"
   },
   "SNA": {
    "closure": {
