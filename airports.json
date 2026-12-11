@@ -1,13 +1,38 @@
 {
- "fetchedAt": "2026-12-10T07:32:21.091Z",
+ "fetchedAt": "2026-12-11T00:34:02.534Z",
  "airports": {
-  "PNS": {
-   "closure": {
-    "text": "!PNS 12/020 PNS AD AP CLSD EXC HEL OPS 2612100600-2612101100",
-    "start": "2026-12-10T06:00:00Z",
-    "end": "2026-12-10T11:00:00Z"
+  "LAS": {
+   "groundDelay": {
+    "reason": "runway construction",
+    "avgMin": 48,
+    "maxMin": 151,
+    "end": "2026-12-11T05:59:00Z"
    },
-   "name": "Pensacola Regional"
+   "departureDelay": {
+    "reason": "RWY:Maintenance",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
+   },
+   "name": "Harry Reid International"
+  },
+  "MIA": {
+   "departureDelay": {
+    "reason": "OTHER:Military OPS",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
+   },
+   "name": "Miami International"
+  },
+  "SFO": {
+   "groundDelay": {
+    "reason": "low ceilings",
+    "avgMin": 45,
+    "maxMin": 104,
+    "end": "2026-12-11T06:59:00Z"
+   },
+   "name": "San Francisco International"
   },
   "SNA": {
    "closure": {
@@ -16,6 +41,15 @@
     "end": "2026-12-12T14:15:00Z"
    },
    "name": "John Wayne Airport-Orange County"
+  },
+  "TEB": {
+   "departureDelay": {
+    "reason": "VOL:Volume",
+    "min": "30 minutes",
+    "max": "44 minutes",
+    "trend": "decreasing"
+   },
+   "name": "Teterboro"
   }
  }
 }
