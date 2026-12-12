@@ -1,24 +1,6 @@
 {
- "fetchedAt": "2026-12-11T15:41:21.805Z",
+ "fetchedAt": "2026-12-12T07:51:32.101Z",
  "airports": {
-  "EWR": {
-   "departureDelay": {
-    "reason": "OTHER: SPECIAL EVENT",
-    "min": "15 minutes",
-    "max": "29 minutes",
-    "trend": "decreasing"
-   },
-   "name": "Newark International"
-  },
-  "LGA": {
-   "departureDelay": {
-    "reason": "WX:WIND RWY CONFIG",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
-   },
-   "name": "La Guardia"
-  },
   "SNA": {
    "closure": {
     "text": "!SNA 12/024 SNA AD AP CLSD DLY 0730-1415 2612080730-2612121415",
