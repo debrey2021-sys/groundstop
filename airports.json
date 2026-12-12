@@ -1,13 +1,37 @@
 {
- "fetchedAt": "2026-12-12T07:51:32.101Z",
+ "fetchedAt": "2026-12-12T23:25:21.359Z",
  "airports": {
-  "SNA": {
-   "closure": {
-    "text": "!SNA 12/024 SNA AD AP CLSD DLY 0730-1415 2612080730-2612121415",
-    "start": "2026-12-08T07:30:00Z",
-    "end": "2026-12-12T14:15:00Z"
+  "CDW": {
+   "groundStop": {
+    "reason": "VIP",
+    "end": "2026-12-13T00:00:00Z"
    },
-   "name": "John Wayne Airport-Orange County"
+   "name": "Essex County Airport"
+  },
+  "EWR": {
+   "groundDelay": {
+    "reason": "security",
+    "avgMin": 125,
+    "maxMin": 541,
+    "end": "2026-12-13T04:59:00Z"
+   },
+   "name": "Newark International"
+  },
+  "MIA": {
+   "departureDelay": {
+    "reason": "VIPM:VIP Movement",
+    "min": "31 minutes",
+    "max": "45 minutes",
+    "trend": "increasing"
+   },
+   "name": "Miami International"
+  },
+  "TEB": {
+   "groundStop": {
+    "reason": "VIP",
+    "end": "2026-12-13T00:00:00Z"
+   },
+   "name": "Teterboro"
   }
  }
 }
