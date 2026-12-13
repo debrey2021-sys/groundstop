@@ -1,37 +1,13 @@
 {
- "fetchedAt": "2026-12-12T23:25:21.359Z",
+ "fetchedAt": "2026-12-13T10:07:46.363Z",
  "airports": {
-  "CDW": {
-   "groundStop": {
-    "reason": "VIP",
-    "end": "2026-12-13T00:00:00Z"
+  "SAN": {
+   "closure": {
+    "text": "!SAN 12/054 SAN AD AP CLSD 2612130847-2612131400",
+    "start": "2026-12-13T08:47:00Z",
+    "end": "2026-12-13T14:00:00Z"
    },
-   "name": "Essex County Airport"
-  },
-  "EWR": {
-   "groundDelay": {
-    "reason": "security",
-    "avgMin": 125,
-    "maxMin": 541,
-    "end": "2026-12-13T04:59:00Z"
-   },
-   "name": "Newark International"
-  },
-  "MIA": {
-   "departureDelay": {
-    "reason": "VIPM:VIP Movement",
-    "min": "31 minutes",
-    "max": "45 minutes",
-    "trend": "increasing"
-   },
-   "name": "Miami International"
-  },
-  "TEB": {
-   "groundStop": {
-    "reason": "VIP",
-    "end": "2026-12-13T00:00:00Z"
-   },
-   "name": "Teterboro"
+   "name": "San Diego-Lindbergh Field"
   }
  }
 }
