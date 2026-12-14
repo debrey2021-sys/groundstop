@@ -1,11 +1,11 @@
 {
- "fetchedAt": "2026-12-14T16:25:09.717Z",
+ "fetchedAt": "2026-12-14T16:27:32.255Z",
  "airports": {
   "FLL": {
    "departureDelay": {
     "reason": "TM Initiatives:STOP:WX",
-    "min": "2 hours and 1 minute",
-    "max": "2 hours and 15 minutes",
+    "min": "2 hours and 16 minutes",
+    "max": "2 hours and 30 minutes",
     "trend": "increasing"
    },
    "name": "Fort Lauderdale/Hollywood International"
