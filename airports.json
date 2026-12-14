@@ -1,13 +1,68 @@
 {
- "fetchedAt": "2026-12-13T10:07:46.363Z",
+ "fetchedAt": "2026-12-14T01:50:22.015Z",
  "airports": {
-  "SAN": {
-   "closure": {
-    "text": "!SAN 12/054 SAN AD AP CLSD 2612130847-2612131400",
-    "start": "2026-12-13T08:47:00Z",
-    "end": "2026-12-13T14:00:00Z"
+  "DAL": {
+   "departureDelay": {
+    "reason": "WX:Thunderstorms",
+    "min": "15 minutes",
+    "max": "29 minutes",
+    "trend": "decreasing"
    },
-   "name": "San Diego-Lindbergh Field"
+   "name": "Dallas Love Field"
+  },
+  "DFW": {
+   "departureDelay": {
+    "reason": "TM Initiatives:SWAP:WX",
+    "min": "31 minutes",
+    "max": "45 minutes",
+    "trend": "increasing"
+   },
+   "name": "Dallas/Ft Worth International"
+  },
+  "FLL": {
+   "departureDelay": {
+    "reason": "RWY:Disabled Aircraft",
+    "min": "30 minutes",
+    "max": "44 minutes",
+    "trend": "decreasing"
+   },
+   "name": "Fort Lauderdale/Hollywood International"
+  },
+  "IAH": {
+   "departureDelay": {
+    "reason": "WX:Thunderstorms",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
+   },
+   "name": "George Bush Intercontinental/Houston"
+  },
+  "MCO": {
+   "departureDelay": {
+    "reason": "TM Initiatives:MIT:WX",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
+   },
+   "name": "Orlando International"
+  },
+  "MIA": {
+   "departureDelay": {
+    "reason": "TM Initiatives:MIT:VOL",
+    "min": "31 minutes",
+    "max": "45 minutes",
+    "trend": "increasing"
+   },
+   "name": "Miami International"
+  },
+  "TPA": {
+   "departureDelay": {
+    "reason": "TM Initiatives:MIT:WX",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
+   },
+   "name": "Tampa International"
   }
  }
 }
