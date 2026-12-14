@@ -1,65 +1,52 @@
 {
- "fetchedAt": "2026-12-14T01:50:22.015Z",
+ "fetchedAt": "2026-12-14T16:25:09.717Z",
  "airports": {
-  "DAL": {
-   "departureDelay": {
-    "reason": "WX:Thunderstorms",
-    "min": "15 minutes",
-    "max": "29 minutes",
-    "trend": "decreasing"
-   },
-   "name": "Dallas Love Field"
-  },
-  "DFW": {
-   "departureDelay": {
-    "reason": "TM Initiatives:SWAP:WX",
-    "min": "31 minutes",
-    "max": "45 minutes",
-    "trend": "increasing"
-   },
-   "name": "Dallas/Ft Worth International"
-  },
   "FLL": {
    "departureDelay": {
-    "reason": "RWY:Disabled Aircraft",
-    "min": "30 minutes",
-    "max": "44 minutes",
-    "trend": "decreasing"
+    "reason": "TM Initiatives:STOP:WX",
+    "min": "2 hours and 1 minute",
+    "max": "2 hours and 15 minutes",
+    "trend": "increasing"
    },
    "name": "Fort Lauderdale/Hollywood International"
   },
-  "IAH": {
+  "MCO": {
+   "groundStop": {
+    "reason": "thunderstorms",
+    "end": "2026-12-14T16:45:00Z"
+   },
+   "groundDelay": {
+    "reason": "thunderstorms",
+    "avgMin": 110,
+    "maxMin": 212,
+    "end": "2026-12-15T00:59:00Z"
+   },
    "departureDelay": {
     "reason": "WX:Thunderstorms",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
-   },
-   "name": "George Bush Intercontinental/Houston"
-  },
-  "MCO": {
-   "departureDelay": {
-    "reason": "TM Initiatives:MIT:WX",
-    "min": "16 minutes",
-    "max": "30 minutes",
+    "min": "2 hours and 31 minutes",
+    "max": "2 hours and 45 minutes",
     "trend": "increasing"
    },
    "name": "Orlando International"
   },
   "MIA": {
+   "groundStop": {
+    "reason": "thunderstorms",
+    "end": "2026-12-14T16:45:00Z"
+   },
    "departureDelay": {
-    "reason": "TM Initiatives:MIT:VOL",
-    "min": "31 minutes",
-    "max": "45 minutes",
+    "reason": "TM Initiatives:STOP:WX",
+    "min": "2 hours and 1 minute",
+    "max": "2 hours and 15 minutes",
     "trend": "increasing"
    },
    "name": "Miami International"
   },
   "TPA": {
    "departureDelay": {
-    "reason": "TM Initiatives:MIT:WX",
-    "min": "16 minutes",
-    "max": "30 minutes",
+    "reason": "WX:Thunderstorms",
+    "min": "2 hours and 1 minute",
+    "max": "2 hours and 15 minutes",
     "trend": "increasing"
    },
    "name": "Tampa International"
