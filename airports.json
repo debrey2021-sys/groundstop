@@ -1,53 +1,41 @@
 {
- "fetchedAt": "2026-12-16T17:12:31.939Z",
+ "fetchedAt": "2026-12-16T23:25:28.455Z",
  "airports": {
   "BOS": {
    "groundDelay": {
     "reason": "wind",
-    "avgMin": 54,
-    "maxMin": 606,
-    "end": "2026-12-17T03:59:00Z"
+    "avgMin": 105,
+    "maxMin": 1440,
+    "end": "2026-12-17T05:59:00Z"
    },
    "name": "General Edward Lawrence Logan International"
+  },
+  "EWR": {
+   "groundDelay": {
+    "reason": "wind",
+    "avgMin": 81,
+    "maxMin": 166,
+    "end": "2026-12-17T03:59:00Z"
+   },
+   "name": "Newark International"
+  },
+  "JFK": {
+   "groundDelay": {
+    "reason": "wind",
+    "avgMin": 76,
+    "maxMin": 140,
+    "end": "2026-12-17T02:59:00Z"
+   },
+   "name": "John F Kennedy International"
   },
   "LGA": {
    "groundDelay": {
     "reason": "wind",
-    "avgMin": 25,
-    "maxMin": 61,
-    "end": "2026-12-17T02:59:00Z"
-   },
-   "departureDelay": {
-    "reason": "TM Initiatives:SWAP:WX",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
+    "avgMin": 88,
+    "maxMin": 228,
+    "end": "2026-12-17T04:59:00Z"
    },
    "name": "La Guardia"
-  },
-  "MIA": {
-   "departureDelay": {
-    "reason": "TM Initiatives:MIT:VOL",
-    "min": "31 minutes",
-    "max": "45 minutes",
-    "trend": "increasing"
-   },
-   "name": "Miami International"
-  },
-  "SAN": {
-   "groundDelay": {
-    "reason": "airport volume",
-    "avgMin": 17,
-    "maxMin": 84,
-    "end": "2026-12-17T02:59:00Z"
-   },
-   "departureDelay": {
-    "reason": "VOL:Compacted Demand",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
-   },
-   "name": "San Diego-Lindbergh Field"
   },
   "SNA": {
    "closure": {
