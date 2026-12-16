@@ -1,21 +1,13 @@
 {
- "fetchedAt": "2026-12-15T12:53:46.090Z",
+ "fetchedAt": "2026-12-16T06:11:11.867Z",
  "airports": {
-  "RDM": {
+  "PNS": {
    "closure": {
-    "text": "!RDM 12/050 RDM AD AP CLSD 2612151248-2612152000",
-    "start": "2026-12-15T12:48:00Z",
-    "end": "2026-12-15T20:00:00Z"
+    "text": "!PNS 12/033 PNS AD AP CLSD EXC HEL OPS 2612160600-2612161100",
+    "start": "2026-12-16T06:00:00Z",
+    "end": "2026-12-16T11:00:00Z"
    },
-   "name": "Roberts Field"
-  },
-  "SNA": {
-   "closure": {
-    "text": "!SNA 12/032 SNA AD AP CLSD DLY 0730-1415 2612150730-2612191415",
-    "start": "2026-12-15T07:30:00Z",
-    "end": "2026-12-19T14:15:00Z"
-   },
-   "name": "John Wayne Airport-Orange County"
+   "name": "Pensacola Regional"
   }
  }
 }
