@@ -1,13 +1,55 @@
 {
- "fetchedAt": "2026-12-16T06:11:11.867Z",
+ "fetchedAt": "2026-12-16T17:10:10.131Z",
  "airports": {
-  "PNS": {
-   "closure": {
-    "text": "!PNS 12/033 PNS AD AP CLSD EXC HEL OPS 2612160600-2612161100",
-    "start": "2026-12-16T06:00:00Z",
-    "end": "2026-12-16T11:00:00Z"
+  "BOS": {
+   "groundDelay": {
+    "reason": "wind",
+    "avgMin": 54,
+    "maxMin": 606,
+    "end": "2026-12-17T03:59:00Z"
    },
-   "name": "Pensacola Regional"
+   "name": "General Edward Lawrence Logan International"
+  },
+  "LGA": {
+   "groundDelay": {
+    "reason": "wind",
+    "avgMin": 25,
+    "maxMin": 61,
+    "end": "2026-12-17T02:59:00Z"
+   },
+   "name": "La Guardia"
+  },
+  "MIA": {
+   "departureDelay": {
+    "reason": "TM Initiatives:MIT:VOL",
+    "min": "31 minutes",
+    "max": "45 minutes",
+    "trend": "increasing"
+   },
+   "name": "Miami International"
+  },
+  "SAN": {
+   "groundDelay": {
+    "reason": "airport volume",
+    "avgMin": 17,
+    "maxMin": 84,
+    "end": "2026-12-17T02:59:00Z"
+   },
+   "departureDelay": {
+    "reason": "VOL:Compacted Demand",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
+   },
+   "name": "San Diego-Lindbergh Field"
+  },
+  "SNA": {
+   "closure": {
+    "text": "!SNA 12/044 SNA AD AP CLSD DLY 0730-1415 2612160730-2612181415",
+    "start": "2026-12-16T07:30:00Z",
+    "end": "2026-12-18T14:15:00Z"
+   },
+   "name": "John Wayne Airport-Orange County"
   }
  }
 }
