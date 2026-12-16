@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-16T17:10:10.131Z",
+ "fetchedAt": "2026-12-16T17:12:31.939Z",
  "airports": {
   "BOS": {
    "groundDelay": {
@@ -16,6 +16,12 @@
     "avgMin": 25,
     "maxMin": 61,
     "end": "2026-12-17T02:59:00Z"
+   },
+   "departureDelay": {
+    "reason": "TM Initiatives:SWAP:WX",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
    },
    "name": "La Guardia"
   },
