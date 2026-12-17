@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-17T20:43:10.713Z",
+ "fetchedAt": "2026-12-17T20:46:43.038Z",
  "airports": {
   "FLL": {
    "groundDelay": {
@@ -18,15 +18,6 @@
     "trend": "decreasing"
    },
    "name": "Miami International"
-  },
-  "SAN": {
-   "groundDelay": {
-    "reason": "airport volume",
-    "avgMin": 23,
-    "maxMin": 48,
-    "end": "2026-12-17T22:29:00Z"
-   },
-   "name": "San Diego-Lindbergh Field"
   },
   "SNA": {
    "closure": {
