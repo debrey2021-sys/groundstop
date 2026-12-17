@@ -1,6 +1,24 @@
 {
- "fetchedAt": "2026-12-17T20:46:43.038Z",
+ "fetchedAt": "2026-12-17T23:54:33.753Z",
  "airports": {
+  "ASE": {
+   "arrivalDelay": {
+    "reason": "ZDV / OTHER:PROCDEURAL COMPLIANCE",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
+   },
+   "name": "Aspen-Pitkin Co/Sardy Field"
+  },
+  "EGE": {
+   "departureDelay": {
+    "reason": "OTHER:PROCEDURAL COMPLIANCE",
+    "min": "31 minutes",
+    "max": "45 minutes",
+    "trend": "increasing"
+   },
+   "name": "Eagle County Regional"
+  },
   "FLL": {
    "groundDelay": {
     "reason": "thunderstorms",
@@ -13,11 +31,20 @@
   "MIA": {
    "departureDelay": {
     "reason": "TM Initiatives:MIT:WX",
-    "min": "30 minutes",
-    "max": "44 minutes",
-    "trend": "decreasing"
+    "min": "31 minutes",
+    "max": "45 minutes",
+    "trend": "increasing"
    },
    "name": "Miami International"
+  },
+  "SFO": {
+   "groundDelay": {
+    "reason": "other",
+    "avgMin": 39,
+    "maxMin": 100,
+    "end": "2026-12-18T05:59:00Z"
+   },
+   "name": "San Francisco International"
   },
   "SNA": {
    "closure": {
