@@ -1,49 +1,23 @@
 {
- "fetchedAt": "2026-12-17T16:35:04.624Z",
+ "fetchedAt": "2026-12-17T20:43:10.713Z",
  "airports": {
   "FLL": {
-   "groundStop": {
+   "groundDelay": {
     "reason": "thunderstorms",
-    "end": "2026-12-17T17:30:00Z"
-   },
-   "departureDelay": {
-    "reason": "WX:Thunderstorms",
-    "min": "46 minutes",
-    "max": "1 hour",
-    "trend": "increasing"
+    "avgMin": 216,
+    "maxMin": 540,
+    "end": "2026-12-18T05:59:00Z"
    },
    "name": "Fort Lauderdale/Hollywood International"
   },
-  "IAH": {
-   "departureDelay": {
-    "reason": "WX:Wind",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
-   },
-   "name": "George Bush Intercontinental/Houston"
-  },
   "MIA": {
-   "groundStop": {
-    "reason": "thunderstorms",
-    "end": "2026-12-17T17:30:00Z"
-   },
    "departureDelay": {
     "reason": "TM Initiatives:MIT:WX",
-    "min": "46 minutes",
-    "max": "1 hour",
-    "trend": "increasing"
+    "min": "30 minutes",
+    "max": "44 minutes",
+    "trend": "decreasing"
    },
    "name": "Miami International"
-  },
-  "ORD": {
-   "departureDelay": {
-    "reason": "WX:Snow/Ice",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
-   },
-   "name": "Chicago OHare International"
   },
   "SAN": {
    "groundDelay": {
