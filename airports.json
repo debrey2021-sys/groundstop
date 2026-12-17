@@ -1,13 +1,49 @@
 {
- "fetchedAt": "2026-12-17T10:11:37.922Z",
+ "fetchedAt": "2026-12-17T16:31:32.290Z",
  "airports": {
-  "PNS": {
-   "closure": {
-    "text": "!PNS 12/034 PNS AD AP CLSD EXC HEL OPS 2612170600-2612171100",
-    "start": "2026-12-17T06:00:00Z",
-    "end": "2026-12-17T11:00:00Z"
+  "FLL": {
+   "groundStop": {
+    "reason": "thunderstorms",
+    "end": "2026-12-17T17:30:00Z"
    },
-   "name": "Pensacola Regional"
+   "departureDelay": {
+    "reason": "WX:Thunderstorms",
+    "min": "46 minutes",
+    "max": "1 hour",
+    "trend": "increasing"
+   },
+   "name": "Fort Lauderdale/Hollywood International"
+  },
+  "MIA": {
+   "groundStop": {
+    "reason": "thunderstorms",
+    "end": "2026-12-17T17:30:00Z"
+   },
+   "departureDelay": {
+    "reason": "TM Initiatives:MIT:WX",
+    "min": "46 minutes",
+    "max": "1 hour",
+    "trend": "increasing"
+   },
+   "name": "Miami International"
+  },
+  "ORD": {
+   "departureDelay": {
+    "reason": "WX:Snow/Ice",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
+   },
+   "name": "Chicago OHare International"
+  },
+  "SAN": {
+   "groundDelay": {
+    "reason": "airport volume",
+    "avgMin": 23,
+    "maxMin": 48,
+    "end": "2026-12-17T22:29:00Z"
+   },
+   "name": "San Diego-Lindbergh Field"
   },
   "SNA": {
    "closure": {
