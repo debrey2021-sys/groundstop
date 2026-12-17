@@ -1,23 +1,13 @@
 {
- "fetchedAt": "2026-12-17T03:23:23.006Z",
+ "fetchedAt": "2026-12-17T10:11:37.922Z",
  "airports": {
-  "LGA": {
-   "groundDelay": {
-    "reason": "wind",
-    "avgMin": 158,
-    "maxMin": 281,
-    "end": "2026-12-17T04:59:00Z"
+  "PNS": {
+   "closure": {
+    "text": "!PNS 12/034 PNS AD AP CLSD EXC HEL OPS 2612170600-2612171100",
+    "start": "2026-12-17T06:00:00Z",
+    "end": "2026-12-17T11:00:00Z"
    },
-   "name": "La Guardia"
-  },
-  "MEM": {
-   "groundDelay": {
-    "reason": "wind",
-    "avgMin": 37,
-    "maxMin": 134,
-    "end": "2026-12-17T06:59:00Z"
-   },
-   "name": "Memphis International"
+   "name": "Pensacola Regional"
   },
   "SNA": {
    "closure": {
