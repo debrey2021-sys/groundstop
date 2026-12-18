@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-18T15:53:17.607Z",
+ "fetchedAt": "2026-12-18T20:10:10.443Z",
  "airports": {
   "ASE": {
    "groundDelay": {
@@ -13,17 +13,26 @@
   "MIA": {
    "departureDelay": {
     "reason": "TM Initiatives:ESP:VOL",
-    "min": "16 minutes",
-    "max": "30 minutes",
+    "min": "31 minutes",
+    "max": "45 minutes",
     "trend": "increasing"
    },
    "name": "Miami International"
   },
+  "ORD": {
+   "departureDelay": {
+    "reason": "VOL:Multi-taxi",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
+   },
+   "name": "Chicago OHare International"
+  },
   "TEB": {
    "departureDelay": {
     "reason": "VOL:Volume",
-    "min": "31 minutes",
-    "max": "45 minutes",
+    "min": "1 hour and 1 minute",
+    "max": "1 hour and 15 minutes",
     "trend": "increasing"
    },
    "name": "Teterboro"
