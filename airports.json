@@ -1,29 +1,11 @@
 {
- "fetchedAt": "2026-12-17T23:54:33.753Z",
+ "fetchedAt": "2026-12-18T03:04:56.133Z",
  "airports": {
-  "ASE": {
-   "arrivalDelay": {
-    "reason": "ZDV / OTHER:PROCDEURAL COMPLIANCE",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
-   },
-   "name": "Aspen-Pitkin Co/Sardy Field"
-  },
-  "EGE": {
-   "departureDelay": {
-    "reason": "OTHER:PROCEDURAL COMPLIANCE",
-    "min": "31 minutes",
-    "max": "45 minutes",
-    "trend": "increasing"
-   },
-   "name": "Eagle County Regional"
-  },
   "FLL": {
    "groundDelay": {
-    "reason": "thunderstorms",
-    "avgMin": 216,
-    "maxMin": 540,
+    "reason": "THUNDERSTORMS",
+    "avgMin": 242,
+    "maxMin": 775,
     "end": "2026-12-18T05:59:00Z"
    },
    "name": "Fort Lauderdale/Hollywood International"
@@ -31,11 +13,20 @@
   "MIA": {
    "departureDelay": {
     "reason": "TM Initiatives:MIT:WX",
-    "min": "31 minutes",
-    "max": "45 minutes",
+    "min": "46 minutes",
+    "max": "1 hour",
     "trend": "increasing"
    },
    "name": "Miami International"
+  },
+  "ORD": {
+   "departureDelay": {
+    "reason": "WX:Snow/Ice",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
+   },
+   "name": "Chicago OHare International"
   },
   "SFO": {
    "groundDelay": {
