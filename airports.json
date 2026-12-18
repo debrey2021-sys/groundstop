@@ -1,41 +1,13 @@
 {
- "fetchedAt": "2026-12-18T03:04:56.133Z",
+ "fetchedAt": "2026-12-18T09:25:17.750Z",
  "airports": {
-  "FLL": {
-   "groundDelay": {
-    "reason": "THUNDERSTORMS",
-    "avgMin": 242,
-    "maxMin": 775,
-    "end": "2026-12-18T05:59:00Z"
+  "PNS": {
+   "closure": {
+    "text": "!PNS 12/035 PNS AD AP CLSD EXC HEL OPS 2612180600-2612181100",
+    "start": "2026-12-18T06:00:00Z",
+    "end": "2026-12-18T11:00:00Z"
    },
-   "name": "Fort Lauderdale/Hollywood International"
-  },
-  "MIA": {
-   "departureDelay": {
-    "reason": "TM Initiatives:MIT:WX",
-    "min": "46 minutes",
-    "max": "1 hour",
-    "trend": "increasing"
-   },
-   "name": "Miami International"
-  },
-  "ORD": {
-   "departureDelay": {
-    "reason": "WX:Snow/Ice",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
-   },
-   "name": "Chicago OHare International"
-  },
-  "SFO": {
-   "groundDelay": {
-    "reason": "other",
-    "avgMin": 39,
-    "maxMin": 100,
-    "end": "2026-12-18T05:59:00Z"
-   },
-   "name": "San Francisco International"
+   "name": "Pensacola Regional"
   },
   "SNA": {
    "closure": {
