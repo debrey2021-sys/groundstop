@@ -1,21 +1,32 @@
 {
- "fetchedAt": "2026-12-18T09:25:17.750Z",
+ "fetchedAt": "2026-12-18T15:53:17.607Z",
  "airports": {
-  "PNS": {
-   "closure": {
-    "text": "!PNS 12/035 PNS AD AP CLSD EXC HEL OPS 2612180600-2612181100",
-    "start": "2026-12-18T06:00:00Z",
-    "end": "2026-12-18T11:00:00Z"
+  "ASE": {
+   "groundDelay": {
+    "reason": "airport volume",
+    "avgMin": 87,
+    "maxMin": 185,
+    "end": "2026-12-19T02:59:00Z"
    },
-   "name": "Pensacola Regional"
+   "name": "Aspen-Pitkin Co/Sardy Field"
   },
-  "SNA": {
-   "closure": {
-    "text": "!SNA 12/044 SNA AD AP CLSD DLY 0730-1415 2612160730-2612181415",
-    "start": "2026-12-16T07:30:00Z",
-    "end": "2026-12-18T14:15:00Z"
+  "MIA": {
+   "departureDelay": {
+    "reason": "TM Initiatives:ESP:VOL",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
    },
-   "name": "John Wayne Airport-Orange County"
+   "name": "Miami International"
+  },
+  "TEB": {
+   "departureDelay": {
+    "reason": "VOL:Volume",
+    "min": "31 minutes",
+    "max": "45 minutes",
+    "trend": "increasing"
+   },
+   "name": "Teterboro"
   }
  }
 }
