@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-19T18:44:12.399Z",
+ "fetchedAt": "2026-12-19T21:42:47.031Z",
  "airports": {
   "ASE": {
    "groundDelay": {
@@ -9,49 +9,6 @@
     "end": "2026-12-20T04:59:00Z"
    },
    "name": "Aspen-Pitkin Co/Sardy Field"
-  },
-  "FLL": {
-   "departureDelay": {
-    "reason": "TM Initiatives:MIT:VOL",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
-   },
-   "name": "Fort Lauderdale/Hollywood International"
-  },
-  "OPF": {
-   "departureDelay": {
-    "reason": "TM Initiatives:MIT:VOL",
-    "min": "46 minutes",
-    "max": "1 hour",
-    "trend": "increasing"
-   },
-   "name": "Miami-Opa Locka Executive Airport"
-  },
-  "RIL": {
-   "groundStop": {
-    "reason": "airport volume",
-    "end": "2026-12-19T19:15:00Z"
-   },
-   "name": "Rifle Garfield County"
-  },
-  "RSW": {
-   "departureDelay": {
-    "reason": "VOL:Volume",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
-   },
-   "name": "Southwest Florida International"
-  },
-  "TEB": {
-   "departureDelay": {
-    "reason": "VOL:Volume",
-    "min": "1 hour and 31 minutes",
-    "max": "1 hour and 45 minutes",
-    "trend": "increasing"
-   },
-   "name": "Teterboro"
   }
  }
 }
