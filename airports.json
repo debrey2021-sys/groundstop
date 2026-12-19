@@ -1,13 +1,23 @@
 {
- "fetchedAt": "2026-12-19T08:32:42.580Z",
+ "fetchedAt": "2026-12-19T14:32:43.399Z",
  "airports": {
-  "SNA": {
-   "closure": {
-    "text": "!SNA 12/045 SNA AD AP CLSD 2612190700-2612191415",
-    "start": "2026-12-19T07:00:00Z",
-    "end": "2026-12-19T14:15:00Z"
+  "ASE": {
+   "groundDelay": {
+    "reason": "airport volume",
+    "avgMin": 130,
+    "maxMin": 279,
+    "end": "2026-12-20T04:59:00Z"
    },
-   "name": "John Wayne Airport-Orange County"
+   "name": "Aspen-Pitkin Co/Sardy Field"
+  },
+  "CLT": {
+   "departureDelay": {
+    "reason": "WX:Snow/Ice",
+    "min": "31 minutes",
+    "max": "45 minutes",
+    "trend": "increasing"
+   },
+   "name": "Charlotte Douglas International"
   }
  }
 }
