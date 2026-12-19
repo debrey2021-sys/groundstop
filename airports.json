@@ -1,41 +1,13 @@
 {
- "fetchedAt": "2026-12-18T20:10:10.443Z",
+ "fetchedAt": "2026-12-19T08:32:42.580Z",
  "airports": {
-  "ASE": {
-   "groundDelay": {
-    "reason": "airport volume",
-    "avgMin": 87,
-    "maxMin": 185,
-    "end": "2026-12-19T02:59:00Z"
+  "SNA": {
+   "closure": {
+    "text": "!SNA 12/045 SNA AD AP CLSD 2612190700-2612191415",
+    "start": "2026-12-19T07:00:00Z",
+    "end": "2026-12-19T14:15:00Z"
    },
-   "name": "Aspen-Pitkin Co/Sardy Field"
-  },
-  "MIA": {
-   "departureDelay": {
-    "reason": "TM Initiatives:ESP:VOL",
-    "min": "31 minutes",
-    "max": "45 minutes",
-    "trend": "increasing"
-   },
-   "name": "Miami International"
-  },
-  "ORD": {
-   "departureDelay": {
-    "reason": "VOL:Multi-taxi",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
-   },
-   "name": "Chicago OHare International"
-  },
-  "TEB": {
-   "departureDelay": {
-    "reason": "VOL:Volume",
-    "min": "1 hour and 1 minute",
-    "max": "1 hour and 15 minutes",
-    "trend": "increasing"
-   },
-   "name": "Teterboro"
+   "name": "John Wayne Airport-Orange County"
   }
  }
 }
