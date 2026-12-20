@@ -1,41 +1,4 @@
 {
- "fetchedAt": "2026-12-20T00:01:54.466Z",
- "airports": {
-  "FLL": {
-   "departureDelay": {
-    "reason": "TM Initiatives:MIT:VOL",
-    "min": "31 minutes",
-    "max": "45 minutes",
-    "trend": "increasing"
-   },
-   "name": "Fort Lauderdale/Hollywood International"
-  },
-  "MCO": {
-   "departureDelay": {
-    "reason": "TM Initiatives:MIT:VOL",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
-   },
-   "name": "Orlando International"
-  },
-  "MIA": {
-   "departureDelay": {
-    "reason": "TM Initiatives:MIT:VOL",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
-   },
-   "name": "Miami International"
-  },
-  "SAN": {
-   "departureDelay": {
-    "reason": "OTHER:Military OPS",
-    "min": "46 minutes",
-    "max": "1 hour",
-    "trend": "increasing"
-   },
-   "name": "San Diego-Lindbergh Field"
-  }
- }
+ "fetchedAt": "2026-12-20T04:43:34.390Z",
+ "airports": {}
 }
