@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-20T15:44:44.851Z",
+ "fetchedAt": "2026-12-20T19:36:34.743Z",
  "airports": {
   "ASE": {
    "groundDelay": {
@@ -10,30 +10,30 @@
    },
    "name": "Aspen-Pitkin Co/Sardy Field"
   },
-  "MIA": {
-   "departureDelay": {
-    "reason": "TM Initiatives:MIT:VOL",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
-   },
-   "name": "Miami International"
-  },
-  "PHL": {
+  "RSW": {
    "departureDelay": {
     "reason": "VOL:Volume",
     "min": "16 minutes",
     "max": "30 minutes",
     "trend": "increasing"
    },
-   "name": "Philadelphia International"
+   "name": "Southwest Florida International"
+  },
+  "SRQ": {
+   "departureDelay": {
+    "reason": "VOL:Volume",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
+   },
+   "name": "Sarasota-Bradenton International"
   },
   "TEB": {
    "departureDelay": {
     "reason": "VOL:Compacted Demand",
-    "min": "46 minutes",
-    "max": "1 hour",
-    "trend": "increasing"
+    "min": "1 hour",
+    "max": "1 hour and 14 minutes",
+    "trend": "decreasing"
    },
    "name": "Teterboro"
   }
