@@ -1,13 +1,41 @@
 {
- "fetchedAt": "2026-12-20T10:26:14.705Z",
+ "fetchedAt": "2026-12-20T15:44:44.851Z",
  "airports": {
-  "SAN": {
-   "closure": {
-    "text": "!SAN 12/065 SAN AD AP CLSD 2612200900-2612201400",
-    "start": "2026-12-20T09:00:00Z",
-    "end": "2026-12-20T14:00:00Z"
+  "ASE": {
+   "groundDelay": {
+    "reason": "airport volume",
+    "avgMin": 33,
+    "maxMin": 110,
+    "end": "2026-12-20T23:59:00Z"
    },
-   "name": "San Diego-Lindbergh Field"
+   "name": "Aspen-Pitkin Co/Sardy Field"
+  },
+  "MIA": {
+   "departureDelay": {
+    "reason": "TM Initiatives:MIT:VOL",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
+   },
+   "name": "Miami International"
+  },
+  "PHL": {
+   "departureDelay": {
+    "reason": "VOL:Volume",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
+   },
+   "name": "Philadelphia International"
+  },
+  "TEB": {
+   "departureDelay": {
+    "reason": "VOL:Compacted Demand",
+    "min": "46 minutes",
+    "max": "1 hour",
+    "trend": "increasing"
+   },
+   "name": "Teterboro"
   }
  }
 }
