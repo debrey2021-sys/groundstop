@@ -1,30 +1,4 @@
 {
- "fetchedAt": "2026-12-21T01:35:44.653Z",
- "airports": {
-  "ASE": {
-   "departureDelay": {
-    "reason": "VOL:Volume",
-    "min": "15 minutes",
-    "max": "29 minutes",
-    "trend": "decreasing"
-   },
-   "name": "Aspen-Pitkin Co/Sardy Field"
-  },
-  "SEA": {
-   "groundStop": {
-    "reason": "snow or ice",
-    "end": "2026-12-21T03:00:00Z"
-   },
-   "name": "Seattle-Tacoma International"
-  },
-  "SFO": {
-   "groundDelay": {
-    "reason": "low ceilings",
-    "avgMin": 80,
-    "maxMin": 157,
-    "end": "2026-12-21T07:59:00Z"
-   },
-   "name": "San Francisco International"
-  }
- }
+ "fetchedAt": "2026-12-21T07:49:56.317Z",
+ "airports": {}
 }
