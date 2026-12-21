@@ -1,39 +1,30 @@
 {
- "fetchedAt": "2026-12-20T22:46:52.224Z",
+ "fetchedAt": "2026-12-21T01:35:44.653Z",
  "airports": {
   "ASE": {
    "departureDelay": {
     "reason": "VOL:Volume",
-    "min": "31 minutes",
-    "max": "45 minutes",
-    "trend": "increasing"
+    "min": "15 minutes",
+    "max": "29 minutes",
+    "trend": "decreasing"
    },
    "name": "Aspen-Pitkin Co/Sardy Field"
-  },
-  "MIA": {
-   "departureDelay": {
-    "reason": "TM Initiatives:MIT:VOL",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
-   },
-   "name": "Miami International"
   },
   "SEA": {
    "groundStop": {
     "reason": "snow or ice",
-    "end": "2026-12-20T23:45:00Z"
+    "end": "2026-12-21T03:00:00Z"
    },
    "name": "Seattle-Tacoma International"
   },
-  "SRQ": {
-   "departureDelay": {
-    "reason": "VOL:Volume",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
+  "SFO": {
+   "groundDelay": {
+    "reason": "low ceilings",
+    "avgMin": 80,
+    "maxMin": 157,
+    "end": "2026-12-21T07:59:00Z"
    },
-   "name": "Sarasota-Bradenton International"
+   "name": "San Francisco International"
   }
  }
 }
