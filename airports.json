@@ -1,6 +1,24 @@
 {
- "fetchedAt": "2026-12-22T11:29:35.984Z",
+ "fetchedAt": "2026-12-22T18:09:20.095Z",
  "airports": {
+  "MIA": {
+   "departureDelay": {
+    "reason": "TM Initiatives:MIT:RWY",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
+   },
+   "name": "Miami International"
+  },
+  "PHX": {
+   "departureDelay": {
+    "reason": "VOL:Multi-taxi",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
+   },
+   "name": "Phoenix Sky Harbor International"
+  },
   "SNA": {
    "closure": {
     "text": "!SNA 12/050 SNA AD AP CLSD DLY 0700-1415 2612220700-2612241415",
