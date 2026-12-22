@@ -1,23 +1,23 @@
 {
- "fetchedAt": "2026-12-22T18:09:20.095Z",
+ "fetchedAt": "2026-12-22T22:58:51.741Z",
  "airports": {
-  "MIA": {
+  "FLL": {
    "departureDelay": {
-    "reason": "TM Initiatives:MIT:RWY",
+    "reason": "TM Initiatives:MIT:VOL",
     "min": "16 minutes",
     "max": "30 minutes",
     "trend": "increasing"
    },
-   "name": "Miami International"
+   "name": "Fort Lauderdale/Hollywood International"
   },
-  "PHX": {
+  "IAH": {
    "departureDelay": {
-    "reason": "VOL:Multi-taxi",
-    "min": "16 minutes",
-    "max": "30 minutes",
+    "reason": "WX:Thunderstorms",
+    "min": "31 minutes",
+    "max": "45 minutes",
     "trend": "increasing"
    },
-   "name": "Phoenix Sky Harbor International"
+   "name": "George Bush Intercontinental/Houston"
   },
   "SNA": {
    "closure": {
