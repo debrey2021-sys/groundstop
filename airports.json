@@ -1,12 +1,32 @@
 {
- "fetchedAt": "2026-12-21T23:38:04.203Z",
+ "fetchedAt": "2026-12-22T04:10:49.003Z",
  "airports": {
+  "DFW": {
+   "departureDelay": {
+    "reason": "STAFF:Staffing",
+    "min": "1 hour and 1 minute",
+    "max": "1 hour and 15 minutes",
+    "trend": "increasing"
+   },
+   "name": "Dallas/Ft Worth International"
+  },
   "SEA": {
-   "groundStop": {
+   "groundDelay": {
     "reason": "snow or ice",
-    "end": "2026-12-22T00:15:00Z"
+    "avgMin": 112,
+    "maxMin": 256,
+    "end": "2026-12-22T07:59:00Z"
    },
    "name": "Seattle-Tacoma International"
+  },
+  "YYC": {
+   "groundDelay": {
+    "reason": "snow or ice",
+    "avgMin": 31,
+    "maxMin": 125,
+    "end": "2026-12-22T05:59:00Z"
+   },
+   "name": "Calgary International Airport"
   }
  }
 }
