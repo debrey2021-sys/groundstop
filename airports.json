@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-23T16:54:28.092Z",
+ "fetchedAt": "2026-12-23T16:58:00.749Z",
  "airports": {
   "ATL": {
    "departureDelay": {
@@ -31,9 +31,9 @@
   "IAH": {
    "departureDelay": {
     "reason": "WX:Wind",
-    "min": "31 minutes",
-    "max": "45 minutes",
-    "trend": "increasing"
+    "min": "15 minutes",
+    "max": "29 minutes",
+    "trend": "decreasing"
    },
    "name": "George Bush Intercontinental/Houston"
   },
