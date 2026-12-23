@@ -1,23 +1,32 @@
 {
- "fetchedAt": "2026-12-22T22:58:51.741Z",
+ "fetchedAt": "2026-12-23T03:09:13.230Z",
  "airports": {
   "FLL": {
    "departureDelay": {
     "reason": "TM Initiatives:MIT:VOL",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
+    "min": "15 minutes",
+    "max": "29 minutes",
+    "trend": "decreasing"
    },
    "name": "Fort Lauderdale/Hollywood International"
   },
-  "IAH": {
-   "departureDelay": {
-    "reason": "WX:Thunderstorms",
-    "min": "31 minutes",
-    "max": "45 minutes",
-    "trend": "increasing"
+  "LAS": {
+   "groundDelay": {
+    "reason": "other",
+    "avgMin": 87,
+    "maxMin": 145,
+    "end": "2026-12-23T07:59:00Z"
    },
-   "name": "George Bush Intercontinental/Houston"
+   "name": "Harry Reid International"
+  },
+  "MEM": {
+   "groundDelay": {
+    "reason": "wind",
+    "avgMin": 79,
+    "maxMin": 103,
+    "end": "2026-12-23T06:59:00Z"
+   },
+   "name": "Memphis International"
   },
   "SNA": {
    "closure": {
