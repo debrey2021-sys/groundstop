@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-23T16:58:00.749Z",
+ "fetchedAt": "2026-12-23T21:41:56.414Z",
  "airports": {
   "ATL": {
    "departureDelay": {
@@ -10,41 +10,32 @@
    },
    "name": "Hartsfield-Jackson Atlanta International"
   },
-  "EWR": {
+  "MSP": {
+   "groundDelay": {
+    "reason": "snow or ice",
+    "avgMin": 134,
+    "maxMin": 257,
+    "end": "2026-12-24T05:59:00Z"
+   },
+   "name": "Minneapolis-St Paul International/Wold-Chamberlain"
+  },
+  "PHX": {
    "departureDelay": {
     "reason": "VOL:Multi-taxi",
-    "min": "15 minutes",
-    "max": "29 minutes",
-    "trend": "decreasing"
-   },
-   "name": "Newark International"
-  },
-  "FLL": {
-   "departureDelay": {
-    "reason": "VOL:Compacted Demand",
     "min": "16 minutes",
     "max": "30 minutes",
     "trend": "increasing"
    },
-   "name": "Fort Lauderdale/Hollywood International"
+   "name": "Phoenix Sky Harbor International"
   },
-  "IAH": {
+  "RSW": {
    "departureDelay": {
-    "reason": "WX:Wind",
-    "min": "15 minutes",
-    "max": "29 minutes",
-    "trend": "decreasing"
-   },
-   "name": "George Bush Intercontinental/Houston"
-  },
-  "MIA": {
-   "departureDelay": {
-    "reason": "TM Initiatives:MIT:VOL",
+    "reason": "VOL:Volume",
     "min": "16 minutes",
     "max": "30 minutes",
     "trend": "increasing"
    },
-   "name": "Miami International"
+   "name": "Southwest Florida International"
   },
   "SNA": {
    "closure": {
@@ -53,15 +44,6 @@
     "end": "2026-12-24T14:15:00Z"
    },
    "name": "John Wayne Airport-Orange County"
-  },
-  "TEB": {
-   "departureDelay": {
-    "reason": "TM Initiatives:MIT:VOL",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
-   },
-   "name": "Teterboro"
   }
  }
 }
