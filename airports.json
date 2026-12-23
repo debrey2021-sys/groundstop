@@ -1,6 +1,51 @@
 {
- "fetchedAt": "2026-12-23T09:51:58.309Z",
+ "fetchedAt": "2026-12-23T16:54:28.092Z",
  "airports": {
+  "ATL": {
+   "departureDelay": {
+    "reason": "WX:Low Ceilings",
+    "min": "31 minutes",
+    "max": "45 minutes",
+    "trend": "increasing"
+   },
+   "name": "Hartsfield-Jackson Atlanta International"
+  },
+  "EWR": {
+   "departureDelay": {
+    "reason": "VOL:Multi-taxi",
+    "min": "15 minutes",
+    "max": "29 minutes",
+    "trend": "decreasing"
+   },
+   "name": "Newark International"
+  },
+  "FLL": {
+   "departureDelay": {
+    "reason": "VOL:Compacted Demand",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
+   },
+   "name": "Fort Lauderdale/Hollywood International"
+  },
+  "IAH": {
+   "departureDelay": {
+    "reason": "WX:Wind",
+    "min": "31 minutes",
+    "max": "45 minutes",
+    "trend": "increasing"
+   },
+   "name": "George Bush Intercontinental/Houston"
+  },
+  "MIA": {
+   "departureDelay": {
+    "reason": "TM Initiatives:MIT:VOL",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
+   },
+   "name": "Miami International"
+  },
   "SNA": {
    "closure": {
     "text": "!SNA 12/050 SNA AD AP CLSD DLY 0700-1415 2612220700-2612241415",
@@ -8,6 +53,15 @@
     "end": "2026-12-24T14:15:00Z"
    },
    "name": "John Wayne Airport-Orange County"
+  },
+  "TEB": {
+   "departureDelay": {
+    "reason": "TM Initiatives:MIT:VOL",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
+   },
+   "name": "Teterboro"
   }
  }
 }
