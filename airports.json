@@ -1,60 +1,6 @@
 {
- "fetchedAt": "2026-12-24T01:55:20.640Z",
+ "fetchedAt": "2026-12-24T08:05:18.830Z",
  "airports": {
-  "ASE": {
-   "departureDelay": {
-    "reason": "WX:Wind",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
-   },
-   "name": "Aspen-Pitkin Co/Sardy Field"
-  },
-  "EWR": {
-   "departureDelay": {
-    "reason": "TM Initiatives:SWAP:WX",
-    "min": "1 hour and 1 minute",
-    "max": "1 hour and 15 minutes",
-    "trend": "increasing"
-   },
-   "name": "Newark International"
-  },
-  "FLL": {
-   "departureDelay": {
-    "reason": "TM Initiatives:MIT:VOL",
-    "min": "31 minutes",
-    "max": "45 minutes",
-    "trend": "increasing"
-   },
-   "name": "Fort Lauderdale/Hollywood International"
-  },
-  "JFK": {
-   "groundDelay": {
-    "reason": "wind",
-    "avgMin": 50,
-    "maxMin": 144,
-    "end": "2026-12-24T04:59:00Z"
-   },
-   "name": "John F Kennedy International"
-  },
-  "MSP": {
-   "groundDelay": {
-    "reason": "snow or ice",
-    "avgMin": 134,
-    "maxMin": 257,
-    "end": "2026-12-24T05:59:00Z"
-   },
-   "name": "Minneapolis-St Paul International/Wold-Chamberlain"
-  },
-  "ORD": {
-   "departureDelay": {
-    "reason": "VOL:Multi-taxi",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
-   },
-   "name": "Chicago OHare International"
-  },
   "SNA": {
    "closure": {
     "text": "!SNA 12/050 SNA AD AP CLSD DLY 0700-1415 2612220700-2612241415",
@@ -62,15 +8,6 @@
     "end": "2026-12-24T14:15:00Z"
    },
    "name": "John Wayne Airport-Orange County"
-  },
-  "TPA": {
-   "departureDelay": {
-    "reason": "TM Initiatives:STOP:WX",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
-   },
-   "name": "Tampa International"
   }
  }
 }
