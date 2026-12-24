@@ -1,13 +1,73 @@
 {
- "fetchedAt": "2026-12-24T08:05:18.830Z",
+ "fetchedAt": "2026-12-24T15:38:28.618Z",
  "airports": {
-  "SNA": {
+  "CDW": {
    "closure": {
-    "text": "!SNA 12/050 SNA AD AP CLSD DLY 0700-1415 2612220700-2612241415",
-    "start": "2026-12-22T07:00:00Z",
-    "end": "2026-12-24T14:15:00Z"
+    "text": "!CDW 12/036 CDW AD AP CLSD 2612241500-2612251700",
+    "start": "2026-12-24T15:00:00Z",
+    "end": "2026-12-25T17:00:00Z"
    },
-   "name": "John Wayne Airport-Orange County"
+   "name": "Essex County Airport"
+  },
+  "EWR": {
+   "groundStop": {
+    "reason": "wind",
+    "end": "2026-12-24T16:30:00Z"
+   },
+   "departureDelay": {
+    "reason": "WX:Thunderstorms",
+    "min": "1 hour and 1 minute",
+    "max": "1 hour and 15 minutes",
+    "trend": "increasing"
+   },
+   "arrivalDelay": {
+    "reason": "ZDC / WX:Wind",
+    "min": "1 hour and 16 minutes",
+    "max": "1 hour and 30 minutes",
+    "trend": "increasing"
+   },
+   "name": "Newark International"
+  },
+  "JFK": {
+   "groundStop": {
+    "reason": "wind",
+    "end": "2026-12-24T16:45:00Z"
+   },
+   "arrivalDelay": {
+    "reason": "ZBW / WX:Wind",
+    "min": "46 minutes",
+    "max": "1 hour",
+    "trend": "increasing"
+   },
+   "name": "John F Kennedy International"
+  },
+  "LGA": {
+   "groundStop": {
+    "reason": "wind",
+    "end": "2026-12-24T17:00:00Z"
+   },
+   "groundDelay": {
+    "reason": "wind",
+    "avgMin": 34,
+    "maxMin": 98,
+    "end": "2026-12-24T23:59:00Z"
+   },
+   "departureDelay": {
+    "reason": "WX:Wind",
+    "min": "1 hour and 46 minutes",
+    "max": "2 hours",
+    "trend": "increasing"
+   },
+   "name": "La Guardia"
+  },
+  "TEB": {
+   "departureDelay": {
+    "reason": "WX:Wind",
+    "min": "46 minutes",
+    "max": "1 hour",
+    "trend": "increasing"
+   },
+   "name": "Teterboro"
   }
  }
 }
