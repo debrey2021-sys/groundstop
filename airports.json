@@ -1,4 +1,14 @@
 {
- "fetchedAt": "2026-12-25T20:14:43.600Z",
- "airports": {}
+ "fetchedAt": "2026-12-25T20:18:15.521Z",
+ "airports": {
+  "SEA": {
+   "departureDelay": {
+    "reason": "VOL:Compacted Demand",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
+   },
+   "name": "Seattle-Tacoma International"
+  }
+ }
 }
