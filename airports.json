@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-25T00:54:55.509Z",
+ "fetchedAt": "2026-12-25T07:13:10.456Z",
  "airports": {
   "CDW": {
    "closure": {
@@ -9,32 +9,13 @@
    },
    "name": "Essex County Airport"
   },
-  "MCO": {
-   "departureDelay": {
-    "reason": "TM Initiatives:MIT:WX",
-    "min": "1 hour and 16 minutes",
-    "max": "1 hour and 30 minutes",
-    "trend": "increasing"
+  "LMT": {
+   "closure": {
+    "text": "!LMT 12/025 LMT AD AP CLSD EXC 2HR \rPPR 133.975/541-891-2620 2612250600-2612251600",
+    "start": "2026-12-25T06:00:00Z",
+    "end": "2026-12-25T16:00:00Z"
    },
-   "name": "Orlando International"
-  },
-  "SFO": {
-   "groundDelay": {
-    "reason": "wind",
-    "avgMin": 71,
-    "maxMin": 159,
-    "end": "2026-12-25T06:59:00Z"
-   },
-   "name": "San Francisco International"
-  },
-  "TPA": {
-   "departureDelay": {
-    "reason": "TM INITIATIVES:STOP:",
-    "min": "1 hour and 1 minute",
-    "max": "1 hour and 15 minutes",
-    "trend": "increasing"
-   },
-   "name": "Tampa International"
+   "name": "Klamath Falls International"
   }
  }
 }
