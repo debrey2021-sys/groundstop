@@ -1,29 +1,4 @@
 {
- "fetchedAt": "2026-12-25T14:46:23.899Z",
- "airports": {
-  "BGM": {
-   "closure": {
-    "text": "!BGM 12/083 BGM AD AP CLSD 2612251046-2612251530",
-    "start": "2026-12-25T10:46:00Z",
-    "end": "2026-12-25T15:30:00Z"
-   },
-   "name": "Binghamton Regional/Edwin A Link Field"
-  },
-  "CDW": {
-   "closure": {
-    "text": "!CDW 12/037 CDW AD AP CLSD EXC HEL 2612251442-2612251700",
-    "start": "2026-12-25T14:42:00Z",
-    "end": "2026-12-25T17:00:00Z"
-   },
-   "name": "Essex County Airport"
-  },
-  "LMT": {
-   "closure": {
-    "text": "!LMT 12/025 LMT AD AP CLSD EXC 2HR \rPPR 133.975/541-891-2620 2612250600-2612251600",
-    "start": "2026-12-25T06:00:00Z",
-    "end": "2026-12-25T16:00:00Z"
-   },
-   "name": "Klamath Falls International"
-  }
- }
+ "fetchedAt": "2026-12-25T20:14:43.600Z",
+ "airports": {}
 }
