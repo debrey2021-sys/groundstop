@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-24T20:50:36.058Z",
+ "fetchedAt": "2026-12-25T00:54:55.509Z",
  "airports": {
   "CDW": {
    "closure": {
@@ -9,68 +9,30 @@
    },
    "name": "Essex County Airport"
   },
-  "EWR": {
-   "groundDelay": {
-    "reason": "wind",
-    "avgMin": 216,
-    "maxMin": 685,
-    "end": "2026-12-25T04:59:00Z"
-   },
-   "name": "Newark International"
-  },
-  "FLL": {
-   "departureDelay": {
-    "reason": "TM Initiatives:MIT:WX",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
-   },
-   "name": "Fort Lauderdale/Hollywood International"
-  },
-  "JFK": {
-   "groundStop": {
-    "reason": "wind",
-    "end": "2026-12-24T21:00:00Z"
-   },
-   "groundDelay": {
-    "reason": "wind",
-    "avgMin": 93,
-    "maxMin": 243,
-    "end": "2026-12-25T04:59:00Z"
-   },
-   "name": "John F Kennedy International"
-  },
   "MCO": {
    "departureDelay": {
     "reason": "TM Initiatives:MIT:WX",
-    "min": "16 minutes",
-    "max": "30 minutes",
+    "min": "1 hour and 16 minutes",
+    "max": "1 hour and 30 minutes",
     "trend": "increasing"
    },
    "name": "Orlando International"
   },
-  "MSP": {
+  "SFO": {
    "groundDelay": {
-    "reason": "disabled aircraft on the runway",
-    "avgMin": 63,
-    "maxMin": 144,
-    "end": "2026-12-25T01:29:00Z"
+    "reason": "wind",
+    "avgMin": 71,
+    "maxMin": 159,
+    "end": "2026-12-25T06:59:00Z"
    },
-   "name": "Minneapolis-St Paul International/Wold-Chamberlain"
-  },
-  "SEA": {
-   "departureDelay": {
-    "reason": "VOL:Compacted Demand",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
-   },
-   "name": "Seattle-Tacoma International"
+   "name": "San Francisco International"
   },
   "TPA": {
-   "groundStop": {
-    "reason": "thunderstorms",
-    "end": "2026-12-24T21:00:00Z"
+   "departureDelay": {
+    "reason": "TM INITIATIVES:STOP:",
+    "min": "1 hour and 1 minute",
+    "max": "1 hour and 15 minutes",
+    "trend": "increasing"
    },
    "name": "Tampa International"
   }
