@@ -1,10 +1,18 @@
 {
- "fetchedAt": "2026-12-25T07:13:10.456Z",
+ "fetchedAt": "2026-12-25T14:46:23.899Z",
  "airports": {
+  "BGM": {
+   "closure": {
+    "text": "!BGM 12/083 BGM AD AP CLSD 2612251046-2612251530",
+    "start": "2026-12-25T10:46:00Z",
+    "end": "2026-12-25T15:30:00Z"
+   },
+   "name": "Binghamton Regional/Edwin A Link Field"
+  },
   "CDW": {
    "closure": {
-    "text": "!CDW 12/036 CDW AD AP CLSD 2612241500-2612251700",
-    "start": "2026-12-24T15:00:00Z",
+    "text": "!CDW 12/037 CDW AD AP CLSD EXC HEL 2612251442-2612251700",
+    "start": "2026-12-25T14:42:00Z",
     "end": "2026-12-25T17:00:00Z"
    },
    "name": "Essex County Airport"
