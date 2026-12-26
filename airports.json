@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-26T17:13:53.363Z",
+ "fetchedAt": "2026-12-26T20:50:46.725Z",
  "airports": {
   "APF": {
    "groundDelay": {
@@ -37,11 +37,20 @@
   "FLL": {
    "departureDelay": {
     "reason": "TM Initiatives:MIT:VOL",
-    "min": "1 hour and 1 minute",
-    "max": "1 hour and 15 minutes",
+    "min": "46 minutes",
+    "max": "1 hour",
     "trend": "increasing"
    },
    "name": "Fort Lauderdale/Hollywood International"
+  },
+  "FMY": {
+   "departureDelay": {
+    "reason": "VOL:Volume",
+    "min": "1 hour and 31 minutes",
+    "max": "1 hour and 45 minutes",
+    "trend": "increasing"
+   },
+   "name": "Page Field"
   },
   "HDN": {
    "groundDelay": {
@@ -52,14 +61,14 @@
    },
    "name": "Yampa Valley"
   },
-  "MIA": {
+  "HPN": {
    "departureDelay": {
-    "reason": "TM Initiatives:MIT:VOL",
-    "min": "30 minutes",
-    "max": "44 minutes",
+    "reason": "VOL:Multi-taxi",
+    "min": "1 hour and 30 minutes",
+    "max": "1 hour and 44 minutes",
     "trend": "decreasing"
    },
-   "name": "Miami International"
+   "name": "Westchester Co"
   },
   "RIL": {
    "groundDelay": {
@@ -72,9 +81,9 @@
   },
   "RSW": {
    "departureDelay": {
-    "reason": "VOL:Volume",
-    "min": "46 minutes",
-    "max": "1 hour",
+    "reason": "VOL:Compacted Demand",
+    "min": "1 hour and 16 minutes",
+    "max": "1 hour and 30 minutes",
     "trend": "increasing"
    },
    "name": "Southwest Florida International"
@@ -82,8 +91,8 @@
   "SFO": {
    "groundDelay": {
     "reason": "other",
-    "avgMin": 107,
-    "maxMin": 346,
+    "avgMin": 89,
+    "maxMin": 416,
     "end": "2026-12-27T06:59:00Z"
    },
    "name": "San Francisco International"
@@ -99,10 +108,10 @@
   },
   "TEB": {
    "departureDelay": {
-    "reason": "STAFF:Staffing",
-    "min": "46 minutes",
-    "max": "1 hour",
-    "trend": "increasing"
+    "reason": "TM Initiatives:SWAP:WX",
+    "min": "15 minutes",
+    "max": "29 minutes",
+    "trend": "decreasing"
    },
    "name": "Teterboro"
   },
