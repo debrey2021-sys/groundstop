@@ -1,20 +1,20 @@
 {
- "fetchedAt": "2026-12-27T17:58:49.518Z",
+ "fetchedAt": "2026-12-27T21:56:05.806Z",
  "airports": {
   "APF": {
-   "groundDelay": {
-    "reason": "airport volume",
-    "avgMin": 206,
-    "maxMin": 370,
-    "end": "2026-12-28T04:59:00Z"
+   "departureDelay": {
+    "reason": "VOL:Volume",
+    "min": "3 hours and 1 minute",
+    "max": "3 hours and 15 minutes",
+    "trend": "increasing"
    },
    "name": "Naples Muni"
   },
   "ASE": {
    "groundDelay": {
-    "reason": "airport volume",
-    "avgMin": 68,
-    "maxMin": 198,
+    "reason": "airspace volume",
+    "avgMin": 152,
+    "maxMin": 570,
     "end": "2026-12-28T02:59:00Z"
    },
    "name": "Aspen-Pitkin Co/Sardy Field"
@@ -31,11 +31,20 @@
   "FLL": {
    "departureDelay": {
     "reason": "TM Initiatives:MIT:VOL",
-    "min": "15 minutes",
-    "max": "29 minutes",
-    "trend": "decreasing"
+    "min": "31 minutes",
+    "max": "45 minutes",
+    "trend": "increasing"
    },
    "name": "Fort Lauderdale/Hollywood International"
+  },
+  "FMY": {
+   "departureDelay": {
+    "reason": "VOL:Volume",
+    "min": "2 hours and 1 minute",
+    "max": "2 hours and 15 minutes",
+    "trend": "increasing"
+   },
+   "name": "Page Field"
   },
   "GUC": {
    "groundDelay": {
@@ -55,15 +64,6 @@
    },
    "name": "Yampa Valley"
   },
-  "HPN": {
-   "departureDelay": {
-    "reason": "VOL:Multi-taxi",
-    "min": "1 hour and 1 minute",
-    "max": "1 hour and 15 minutes",
-    "trend": "increasing"
-   },
-   "name": "Westchester Co"
-  },
   "IAH": {
    "departureDelay": {
     "reason": "WX:Wind",
@@ -72,6 +72,15 @@
     "trend": "decreasing"
    },
    "name": "George Bush Intercontinental/Houston"
+  },
+  "MCO": {
+   "departureDelay": {
+    "reason": "TM Initiatives:STOP:WX",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
+   },
+   "name": "Orlando International"
   },
   "MTJ": {
    "groundDelay": {
@@ -82,14 +91,14 @@
    },
    "name": "Montrose Rgnl"
   },
-  "ORD": {
+  "OPF": {
    "departureDelay": {
     "reason": "VOL:Volume",
     "min": "16 minutes",
     "max": "30 minutes",
     "trend": "increasing"
    },
-   "name": "Chicago OHare International"
+   "name": "Miami-Opa Locka Executive Airport"
   },
   "RIL": {
    "groundDelay": {
@@ -103,9 +112,9 @@
   "RSW": {
    "departureDelay": {
     "reason": "VOL:Volume",
-    "min": "31 minutes",
-    "max": "45 minutes",
-    "trend": "increasing"
+    "min": "1 hour and 15 minutes",
+    "max": "1 hour and 29 minutes",
+    "trend": "decreasing"
    },
    "name": "Southwest Florida International"
   },
@@ -122,8 +131,8 @@
    "groundDelay": {
     "reason": "low ceilings",
     "avgMin": 54,
-    "maxMin": 138,
-    "end": "2026-12-27T21:59:00Z"
+    "maxMin": 207,
+    "end": "2026-12-28T07:29:00Z"
    },
    "name": "San Francisco International"
   },
