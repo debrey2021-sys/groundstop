@@ -1,12 +1,4 @@
 {
- "fetchedAt": "2026-12-27T05:38:50.114Z",
- "airports": {
-  "LAS": {
-   "groundStop": {
-    "reason": "STAFFING",
-    "end": "2026-12-27T06:15:00Z"
-   },
-   "name": "Harry Reid International"
-  }
- }
+ "fetchedAt": "2026-12-27T12:03:54.417Z",
+ "airports": {}
 }
