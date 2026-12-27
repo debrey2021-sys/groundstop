@@ -1,59 +1,12 @@
 {
- "fetchedAt": "2026-12-27T00:10:56.923Z",
+ "fetchedAt": "2026-12-27T05:38:50.114Z",
  "airports": {
-  "APF": {
-   "groundDelay": {
-    "reason": "airport volume",
-    "avgMin": 185,
-    "maxMin": 275,
-    "end": "2026-12-27T03:59:00Z"
+  "LAS": {
+   "groundStop": {
+    "reason": "STAFFING",
+    "end": "2026-12-27T06:15:00Z"
    },
-   "name": "Naples Muni"
-  },
-  "FLL": {
-   "departureDelay": {
-    "reason": "TM Initiatives:MIT:VOL",
-    "min": "46 minutes",
-    "max": "1 hour",
-    "trend": "increasing"
-   },
-   "name": "Fort Lauderdale/Hollywood International"
-  },
-  "HPN": {
-   "departureDelay": {
-    "reason": "TM Initiatives:MINIT:VOL",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
-   },
-   "name": "Westchester Co"
-  },
-  "SFO": {
-   "groundDelay": {
-    "reason": "other",
-    "avgMin": 89,
-    "maxMin": 416,
-    "end": "2026-12-27T06:59:00Z"
-   },
-   "name": "San Francisco International"
-  },
-  "SUA": {
-   "groundDelay": {
-    "reason": "airport volume",
-    "avgMin": 145,
-    "maxMin": 301,
-    "end": "2026-12-27T02:59:00Z"
-   },
-   "name": "Witham Field"
-  },
-  "TPA": {
-   "departureDelay": {
-    "reason": "VOL:Volume",
-    "min": "15 minutes",
-    "max": "29 minutes",
-    "trend": "decreasing"
-   },
-   "name": "Tampa International"
+   "name": "Harry Reid International"
   }
  }
 }
