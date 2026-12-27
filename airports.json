@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-26T20:50:46.725Z",
+ "fetchedAt": "2026-12-27T00:10:56.923Z",
  "airports": {
   "APF": {
    "groundDelay": {
@@ -8,31 +8,7 @@
     "maxMin": 275,
     "end": "2026-12-27T03:59:00Z"
    },
-   "departureDelay": {
-    "reason": "VOL:Volume",
-    "min": "31 minutes",
-    "max": "45 minutes",
-    "trend": "increasing"
-   },
    "name": "Naples Muni"
-  },
-  "ASE": {
-   "groundDelay": {
-    "reason": "airport volume",
-    "avgMin": 205,
-    "maxMin": 635,
-    "end": "2026-12-27T04:59:00Z"
-   },
-   "name": "Aspen-Pitkin Co/Sardy Field"
-  },
-  "EGE": {
-   "groundDelay": {
-    "reason": "airport volume",
-    "avgMin": 62,
-    "maxMin": 145,
-    "end": "2026-12-27T01:59:00Z"
-   },
-   "name": "Eagle County Regional"
   },
   "FLL": {
    "departureDelay": {
@@ -43,50 +19,14 @@
    },
    "name": "Fort Lauderdale/Hollywood International"
   },
-  "FMY": {
-   "departureDelay": {
-    "reason": "VOL:Volume",
-    "min": "1 hour and 31 minutes",
-    "max": "1 hour and 45 minutes",
-    "trend": "increasing"
-   },
-   "name": "Page Field"
-  },
-  "HDN": {
-   "groundDelay": {
-    "reason": "airport volume",
-    "avgMin": 71,
-    "maxMin": 146,
-    "end": "2026-12-27T04:59:00Z"
-   },
-   "name": "Yampa Valley"
-  },
   "HPN": {
    "departureDelay": {
-    "reason": "VOL:Multi-taxi",
-    "min": "1 hour and 30 minutes",
-    "max": "1 hour and 44 minutes",
-    "trend": "decreasing"
-   },
-   "name": "Westchester Co"
-  },
-  "RIL": {
-   "groundDelay": {
-    "reason": "airport volume",
-    "avgMin": 78,
-    "maxMin": 173,
-    "end": "2026-12-27T01:59:00Z"
-   },
-   "name": "Rifle Garfield County"
-  },
-  "RSW": {
-   "departureDelay": {
-    "reason": "VOL:Compacted Demand",
-    "min": "1 hour and 16 minutes",
-    "max": "1 hour and 30 minutes",
+    "reason": "TM Initiatives:MINIT:VOL",
+    "min": "16 minutes",
+    "max": "30 minutes",
     "trend": "increasing"
    },
-   "name": "Southwest Florida International"
+   "name": "Westchester Co"
   },
   "SFO": {
    "groundDelay": {
@@ -106,30 +46,12 @@
    },
    "name": "Witham Field"
   },
-  "TEB": {
-   "departureDelay": {
-    "reason": "TM Initiatives:SWAP:WX",
-    "min": "15 minutes",
-    "max": "29 minutes",
-    "trend": "decreasing"
-   },
-   "name": "Teterboro"
-  },
-  "TEX": {
-   "groundDelay": {
-    "reason": "airport volume",
-    "avgMin": 95,
-    "maxMin": 159,
-    "end": "2026-12-27T00:59:00Z"
-   },
-   "name": "Telluride Rgnl"
-  },
   "TPA": {
    "departureDelay": {
     "reason": "VOL:Volume",
-    "min": "46 minutes",
-    "max": "1 hour",
-    "trend": "increasing"
+    "min": "15 minutes",
+    "max": "29 minutes",
+    "trend": "decreasing"
    },
    "name": "Tampa International"
   }
