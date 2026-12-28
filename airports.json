@@ -1,4 +1,93 @@
 {
- "fetchedAt": "2026-12-28T08:57:49.514Z",
- "airports": {}
+ "fetchedAt": "2026-12-28T19:46:01.775Z",
+ "airports": {
+  "APF": {
+   "departureDelay": {
+    "reason": "VOL:Compacted Demand",
+    "min": "1 hour and 1 minute",
+    "max": "1 hour and 15 minutes",
+    "trend": "increasing"
+   },
+   "name": "Naples Muni"
+  },
+  "ASE": {
+   "groundDelay": {
+    "reason": "airport volume",
+    "avgMin": 48,
+    "maxMin": 151,
+    "end": "2026-12-29T00:59:00Z"
+   },
+   "name": "Aspen-Pitkin Co/Sardy Field"
+  },
+  "EGE": {
+   "groundDelay": {
+    "reason": "airspace volume",
+    "avgMin": 16,
+    "maxMin": 105,
+    "end": "2026-12-28T23:59:00Z"
+   },
+   "name": "Eagle County Regional"
+  },
+  "EWR": {
+   "groundStop": {
+    "reason": "wind",
+    "end": "2026-12-28T20:15:00Z"
+   },
+   "name": "Newark International"
+  },
+  "FLL": {
+   "departureDelay": {
+    "reason": "TM Initiatives:MIT:VOL",
+    "min": "30 minutes",
+    "max": "44 minutes",
+    "trend": "decreasing"
+   },
+   "name": "Fort Lauderdale/Hollywood International"
+  },
+  "HDN": {
+   "groundDelay": {
+    "reason": "airport volume",
+    "avgMin": 40,
+    "maxMin": 93,
+    "end": "2026-12-29T00:59:00Z"
+   },
+   "name": "Yampa Valley"
+  },
+  "MIA": {
+   "departureDelay": {
+    "reason": "TM Initiatives:MIT:VOL",
+    "min": "1 hour and 1 minute",
+    "max": "1 hour and 15 minutes",
+    "trend": "increasing"
+   },
+   "name": "Miami International"
+  },
+  "PHL": {
+   "departureDelay": {
+    "reason": "WX:Wind",
+    "min": "31 minutes",
+    "max": "45 minutes",
+    "trend": "increasing"
+   },
+   "name": "Philadelphia International"
+  },
+  "RSW": {
+   "departureDelay": {
+    "reason": "VOL:Volume",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
+   },
+   "name": "Southwest Florida International"
+  },
+  "SFO": {
+   "groundDelay": {
+    "reason": "wind",
+    "avgMin": 90,
+    "maxMin": 198,
+    "end": "2026-12-29T06:59:00Z"
+   },
+   "name": "San Francisco International"
+  }
+ }
 }
