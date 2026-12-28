@@ -1,32 +1,14 @@
 {
- "fetchedAt": "2026-12-27T21:56:05.806Z",
+ "fetchedAt": "2026-12-28T01:54:02.436Z",
  "airports": {
   "APF": {
    "departureDelay": {
     "reason": "VOL:Volume",
-    "min": "3 hours and 1 minute",
-    "max": "3 hours and 15 minutes",
+    "min": "31 minutes",
+    "max": "45 minutes",
     "trend": "increasing"
    },
    "name": "Naples Muni"
-  },
-  "ASE": {
-   "groundDelay": {
-    "reason": "airspace volume",
-    "avgMin": 152,
-    "maxMin": 570,
-    "end": "2026-12-28T02:59:00Z"
-   },
-   "name": "Aspen-Pitkin Co/Sardy Field"
-  },
-  "EGE": {
-   "groundDelay": {
-    "reason": "airport volume",
-    "avgMin": 40,
-    "maxMin": 125,
-    "end": "2026-12-28T01:59:00Z"
-   },
-   "name": "Eagle County Regional"
   },
   "FLL": {
    "departureDelay": {
@@ -37,122 +19,41 @@
    },
    "name": "Fort Lauderdale/Hollywood International"
   },
-  "FMY": {
-   "departureDelay": {
-    "reason": "VOL:Volume",
-    "min": "2 hours and 1 minute",
-    "max": "2 hours and 15 minutes",
-    "trend": "increasing"
-   },
-   "name": "Page Field"
-  },
-  "GUC": {
-   "groundDelay": {
-    "reason": "airspace volume",
-    "avgMin": 101,
-    "maxMin": 156,
-    "end": "2026-12-28T00:59:00Z"
-   },
-   "name": "Gunnison-Crested Butte Rgnl"
-  },
-  "HDN": {
-   "groundDelay": {
-    "reason": "airport volume",
-    "avgMin": 129,
-    "maxMin": 290,
-    "end": "2026-12-28T04:59:00Z"
-   },
-   "name": "Yampa Valley"
-  },
-  "IAH": {
-   "departureDelay": {
-    "reason": "WX:Wind",
-    "min": "15 minutes",
-    "max": "29 minutes",
-    "trend": "decreasing"
-   },
-   "name": "George Bush Intercontinental/Houston"
-  },
   "MCO": {
    "departureDelay": {
-    "reason": "TM Initiatives:STOP:WX",
+    "reason": "TM Initiatives:MIT:VOL",
     "min": "16 minutes",
     "max": "30 minutes",
     "trend": "increasing"
    },
    "name": "Orlando International"
   },
-  "MTJ": {
-   "groundDelay": {
-    "reason": "airspace volume",
-    "avgMin": 106,
-    "maxMin": 135,
-    "end": "2026-12-27T23:59:00Z"
-   },
-   "name": "Montrose Rgnl"
-  },
-  "OPF": {
+  "MIA": {
    "departureDelay": {
-    "reason": "VOL:Volume",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
-   },
-   "name": "Miami-Opa Locka Executive Airport"
-  },
-  "RIL": {
-   "groundDelay": {
-    "reason": "airport volume",
-    "avgMin": 33,
-    "maxMin": 89,
-    "end": "2026-12-28T02:59:00Z"
-   },
-   "name": "Rifle Garfield County"
-  },
-  "RSW": {
-   "departureDelay": {
-    "reason": "VOL:Volume",
-    "min": "1 hour and 15 minutes",
-    "max": "1 hour and 29 minutes",
+    "reason": "TM Initiatives:MIT:VOL",
+    "min": "15 minutes",
+    "max": "29 minutes",
     "trend": "decreasing"
    },
-   "name": "Southwest Florida International"
+   "name": "Miami International"
   },
   "SAN": {
    "groundDelay": {
     "reason": "airport volume",
-    "avgMin": 24,
-    "maxMin": 64,
-    "end": "2026-12-28T00:59:00Z"
+    "avgMin": 40,
+    "maxMin": 101,
+    "end": "2026-12-28T06:59:00Z"
    },
    "name": "San Diego-Lindbergh Field"
   },
   "SFO": {
    "groundDelay": {
-    "reason": "low ceilings",
-    "avgMin": 54,
-    "maxMin": 207,
-    "end": "2026-12-28T07:29:00Z"
+    "reason": "other",
+    "avgMin": 147,
+    "maxMin": 307,
+    "end": "2026-12-28T07:59:00Z"
    },
    "name": "San Francisco International"
-  },
-  "SUA": {
-   "groundDelay": {
-    "reason": "airport volume",
-    "avgMin": 185,
-    "maxMin": 318,
-    "end": "2026-12-28T01:59:00Z"
-   },
-   "name": "Witham Field"
-  },
-  "TEX": {
-   "groundDelay": {
-    "reason": "airport volume",
-    "avgMin": 111,
-    "maxMin": 283,
-    "end": "2026-12-28T03:59:00Z"
-   },
-   "name": "Telluride Rgnl"
   }
  }
 }
