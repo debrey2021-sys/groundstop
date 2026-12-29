@@ -1,6 +1,78 @@
 {
- "fetchedAt": "2026-12-29T09:58:54.214Z",
+ "fetchedAt": "2026-12-29T17:45:15.031Z",
  "airports": {
+  "APF": {
+   "groundDelay": {
+    "reason": "airport volume",
+    "avgMin": 74,
+    "maxMin": 220,
+    "end": "2026-12-29T22:59:00Z"
+   },
+   "name": "Naples Muni"
+  },
+  "EWR": {
+   "departureDelay": {
+    "reason": "TM Initiatives:MINIT:VOL",
+    "min": "31 minutes",
+    "max": "45 minutes",
+    "trend": "increasing"
+   },
+   "name": "Newark International"
+  },
+  "FLL": {
+   "departureDelay": {
+    "reason": "TM Initiatives:MIT:VOL",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
+   },
+   "name": "Fort Lauderdale/Hollywood International"
+  },
+  "HDN": {
+   "groundDelay": {
+    "reason": "airport volume",
+    "avgMin": 45,
+    "maxMin": 117,
+    "end": "2026-12-30T00:59:00Z"
+   },
+   "name": "Yampa Valley"
+  },
+  "LGA": {
+   "departureDelay": {
+    "reason": "TM Initiatives:SWAP:WX",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
+   },
+   "name": "La Guardia"
+  },
+  "MIA": {
+   "departureDelay": {
+    "reason": "TM Initiatives:MIT:VOL",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
+   },
+   "name": "Miami International"
+  },
+  "OPF": {
+   "departureDelay": {
+    "reason": "VOL:Volume",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
+   },
+   "name": "Miami-Opa Locka Executive Airport"
+  },
+  "SFO": {
+   "groundDelay": {
+    "reason": "wind",
+    "avgMin": 199,
+    "maxMin": 331,
+    "end": "2026-12-30T07:59:00Z"
+   },
+   "name": "San Francisco International"
+  },
   "SNA": {
    "closure": {
     "text": "!SNA 12/063 SNA AD AP CLSD DLY 0700-1415 2612290700-2612311415",
@@ -8,6 +80,15 @@
     "end": "2026-12-31T14:15:00Z"
    },
    "name": "John Wayne Airport-Orange County"
+  },
+  "TEB": {
+   "departureDelay": {
+    "reason": "TM Initiatives:Metering:",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
+   },
+   "name": "Teterboro"
   }
  }
 }
