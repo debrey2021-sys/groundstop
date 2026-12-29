@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-29T02:37:16.176Z",
+ "fetchedAt": "2026-12-29T02:39:38.281Z",
  "airports": {
   "BOS": {
    "departureDelay": {
@@ -32,8 +32,8 @@
    "groundDelay": {
     "reason": "wind",
     "avgMin": 90,
-    "maxMin": 198,
-    "end": "2026-12-29T06:59:00Z"
+    "maxMin": 256,
+    "end": "2026-12-29T07:59:00Z"
    },
    "name": "San Francisco International"
   }
