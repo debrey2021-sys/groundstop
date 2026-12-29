@@ -1,41 +1,13 @@
 {
- "fetchedAt": "2026-12-29T02:39:38.281Z",
+ "fetchedAt": "2026-12-29T09:58:54.214Z",
  "airports": {
-  "BOS": {
-   "departureDelay": {
-    "reason": "WX:Wind",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
+  "SNA": {
+   "closure": {
+    "text": "!SNA 12/063 SNA AD AP CLSD DLY 0700-1415 2612290700-2612311415",
+    "start": "2026-12-29T07:00:00Z",
+    "end": "2026-12-31T14:15:00Z"
    },
-   "name": "General Edward Lawrence Logan International"
-  },
-  "EWR": {
-   "groundDelay": {
-    "reason": "wind",
-    "avgMin": 115,
-    "maxMin": 523,
-    "end": "2026-12-29T05:59:00Z"
-   },
-   "name": "Newark International"
-  },
-  "SAN": {
-   "groundDelay": {
-    "reason": "airport volume",
-    "avgMin": 36,
-    "maxMin": 77,
-    "end": "2026-12-29T05:59:00Z"
-   },
-   "name": "San Diego-Lindbergh Field"
-  },
-  "SFO": {
-   "groundDelay": {
-    "reason": "wind",
-    "avgMin": 90,
-    "maxMin": 256,
-    "end": "2026-12-29T07:59:00Z"
-   },
-   "name": "San Francisco International"
+   "name": "John Wayne Airport-Orange County"
   }
  }
 }
