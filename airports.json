@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-29T22:52:26.817Z",
+ "fetchedAt": "2026-12-29T22:53:38.447Z",
  "airports": {
   "BOS": {
    "groundDelay": {
@@ -13,8 +13,8 @@
   "MIA": {
    "departureDelay": {
     "reason": "TM Initiatives:ESP:VOL",
-    "min": "31 minutes",
-    "max": "45 minutes",
+    "min": "46 minutes",
+    "max": "1 hour",
     "trend": "increasing"
    },
    "name": "Miami International"
