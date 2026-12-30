@@ -1,29 +1,50 @@
 {
- "fetchedAt": "2026-12-30T10:34:34.516Z",
+ "fetchedAt": "2026-12-30T17:57:18.750Z",
  "airports": {
-  "LGA": {
-   "closure": {
-    "text": "!LGA 12/393 LGA AD AP CLSD 2612300656-2612301100",
-    "start": "2026-12-30T06:56:00Z",
-    "end": "2026-12-30T11:00:00Z"
+  "APF": {
+   "groundDelay": {
+    "reason": "airport volume",
+    "avgMin": 66,
+    "maxMin": 195,
+    "end": "2026-12-30T22:59:00Z"
    },
-   "name": "La Guardia"
+   "name": "Naples Muni"
   },
-  "SNA": {
-   "closure": {
-    "text": "!SNA 12/069 SNA AD AP CLSD 2612300700-2612301415",
-    "start": "2026-12-30T07:00:00Z",
-    "end": "2026-12-30T14:15:00Z"
+  "FLL": {
+   "departureDelay": {
+    "reason": "VOL:Compacted Demand",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
    },
-   "name": "John Wayne Airport-Orange County"
+   "name": "Fort Lauderdale/Hollywood International"
   },
-  "SUN": {
-   "closure": {
-    "text": "!SUN 12/174 SUN AD AP CLSD 2612300737-2612301400",
-    "start": "2026-12-30T07:37:00Z",
-    "end": "2026-12-30T14:00:00Z"
+  "MIA": {
+   "departureDelay": {
+    "reason": "TM Initiatives:ESP:VOL",
+    "min": "15 minutes",
+    "max": "29 minutes",
+    "trend": "decreasing"
    },
-   "name": "Friedman Memorial"
+   "name": "Miami International"
+  },
+  "RSW": {
+   "departureDelay": {
+    "reason": "TM Initiatives:Other:ZJX TMI",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
+   },
+   "name": "Southwest Florida International"
+  },
+  "SFO": {
+   "groundDelay": {
+    "reason": "wind",
+    "avgMin": 100,
+    "maxMin": 242,
+    "end": "2026-12-31T07:59:00Z"
+   },
+   "name": "San Francisco International"
   }
  }
 }
