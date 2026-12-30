@@ -1,23 +1,29 @@
 {
- "fetchedAt": "2026-12-30T03:05:44.067Z",
+ "fetchedAt": "2026-12-30T10:34:34.516Z",
  "airports": {
-  "LAS": {
-   "groundDelay": {
-    "reason": "other",
-    "avgMin": 73,
-    "maxMin": 148,
-    "end": "2026-12-30T07:59:00Z"
+  "LGA": {
+   "closure": {
+    "text": "!LGA 12/393 LGA AD AP CLSD 2612300656-2612301100",
+    "start": "2026-12-30T06:56:00Z",
+    "end": "2026-12-30T11:00:00Z"
    },
-   "name": "Harry Reid International"
+   "name": "La Guardia"
   },
-  "SFO": {
-   "groundDelay": {
-    "reason": "wind",
-    "avgMin": 286,
-    "maxMin": 910,
-    "end": "2026-12-30T07:59:00Z"
+  "SNA": {
+   "closure": {
+    "text": "!SNA 12/069 SNA AD AP CLSD 2612300700-2612301415",
+    "start": "2026-12-30T07:00:00Z",
+    "end": "2026-12-30T14:15:00Z"
    },
-   "name": "San Francisco International"
+   "name": "John Wayne Airport-Orange County"
+  },
+  "SUN": {
+   "closure": {
+    "text": "!SUN 12/174 SUN AD AP CLSD 2612300737-2612301400",
+    "start": "2026-12-30T07:37:00Z",
+    "end": "2026-12-30T14:00:00Z"
+   },
+   "name": "Friedman Memorial"
   }
  }
 }
