@@ -1,23 +1,14 @@
 {
- "fetchedAt": "2026-12-30T17:57:18.750Z",
+ "fetchedAt": "2026-12-30T23:15:25.648Z",
  "airports": {
-  "APF": {
+  "LAS": {
    "groundDelay": {
-    "reason": "airport volume",
-    "avgMin": 66,
-    "maxMin": 195,
-    "end": "2026-12-30T22:59:00Z"
+    "reason": "wind",
+    "avgMin": 75,
+    "maxMin": 277,
+    "end": "2026-12-31T07:59:00Z"
    },
-   "name": "Naples Muni"
-  },
-  "FLL": {
-   "departureDelay": {
-    "reason": "VOL:Compacted Demand",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
-   },
-   "name": "Fort Lauderdale/Hollywood International"
+   "name": "Harry Reid International"
   },
   "MIA": {
    "departureDelay": {
@@ -27,15 +18,6 @@
     "trend": "decreasing"
    },
    "name": "Miami International"
-  },
-  "RSW": {
-   "departureDelay": {
-    "reason": "TM Initiatives:Other:ZJX TMI",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
-   },
-   "name": "Southwest Florida International"
   },
   "SFO": {
    "groundDelay": {
