@@ -1,29 +1,20 @@
 {
- "fetchedAt": "2026-12-29T22:53:38.447Z",
+ "fetchedAt": "2026-12-30T03:05:44.067Z",
  "airports": {
-  "BOS": {
+  "LAS": {
    "groundDelay": {
     "reason": "other",
-    "avgMin": 41,
-    "maxMin": 97,
-    "end": "2026-12-30T04:59:00Z"
+    "avgMin": 73,
+    "maxMin": 148,
+    "end": "2026-12-30T07:59:00Z"
    },
-   "name": "General Edward Lawrence Logan International"
-  },
-  "MIA": {
-   "departureDelay": {
-    "reason": "TM Initiatives:ESP:VOL",
-    "min": "46 minutes",
-    "max": "1 hour",
-    "trend": "increasing"
-   },
-   "name": "Miami International"
+   "name": "Harry Reid International"
   },
   "SFO": {
    "groundDelay": {
     "reason": "wind",
-    "avgMin": 199,
-    "maxMin": 331,
+    "avgMin": 286,
+    "maxMin": 910,
     "end": "2026-12-30T07:59:00Z"
    },
    "name": "San Francisco International"
