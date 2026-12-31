@@ -1,23 +1,4 @@
 {
- "fetchedAt": "2026-12-31T03:44:21.418Z",
- "airports": {
-  "MIA": {
-   "departureDelay": {
-    "reason": "VOL:Compacted Demand",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
-   },
-   "name": "Miami International"
-  },
-  "SFO": {
-   "groundDelay": {
-    "reason": "wind",
-    "avgMin": 100,
-    "maxMin": 242,
-    "end": "2026-12-31T07:59:00Z"
-   },
-   "name": "San Francisco International"
-  }
- }
+ "fetchedAt": "2026-12-31T11:36:49.534Z",
+ "airports": {}
 }
