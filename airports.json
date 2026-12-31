@@ -1,15 +1,6 @@
 {
- "fetchedAt": "2026-12-31T03:43:09.338Z",
+ "fetchedAt": "2026-12-31T03:44:21.418Z",
  "airports": {
-  "LAS": {
-   "groundDelay": {
-    "reason": "wind",
-    "avgMin": 75,
-    "maxMin": 277,
-    "end": "2026-12-31T07:59:00Z"
-   },
-   "name": "Harry Reid International"
-  },
   "MIA": {
    "departureDelay": {
     "reason": "VOL:Compacted Demand",
