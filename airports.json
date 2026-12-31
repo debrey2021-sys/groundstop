@@ -1,4 +1,14 @@
 {
- "fetchedAt": "2026-12-31T11:36:49.534Z",
- "airports": {}
+ "fetchedAt": "2026-12-31T18:59:14.018Z",
+ "airports": {
+  "SAN": {
+   "groundDelay": {
+    "reason": "wind",
+    "avgMin": 39,
+    "maxMin": 105,
+    "end": "2026-12-31T21:59:00Z"
+   },
+   "name": "San Diego-Lindbergh Field"
+  }
+ }
 }
