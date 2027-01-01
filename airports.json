@@ -1,14 +1,13 @@
 {
- "fetchedAt": "2027-01-01T00:04:33.709Z",
+ "fetchedAt": "2027-01-01T06:35:25.566Z",
  "airports": {
-  "LAS": {
-   "groundDelay": {
-    "reason": "wind",
-    "avgMin": 49,
-    "maxMin": 210,
-    "end": "2027-01-01T03:59:00Z"
+  "IDA": {
+   "closure": {
+    "text": "!IDA 01/008 IDA AD AP CLSD EXC 15MIN \rPPR 118.5 2701010323-2701011400",
+    "start": "2027-01-01T03:23:00Z",
+    "end": "2027-01-01T14:00:00Z"
    },
-   "name": "Harry Reid International"
+   "name": "Fanning Field"
   }
  }
 }
