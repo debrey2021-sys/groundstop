@@ -1,14 +1,21 @@
 {
- "fetchedAt": "2027-01-01T15:19:17.724Z",
+ "fetchedAt": "2027-01-01T21:43:53.356Z",
  "airports": {
-  "DFW": {
-   "departureDelay": {
-    "reason": "RWY:Construction",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
+  "LAS": {
+   "groundDelay": {
+    "reason": "wind",
+    "avgMin": 274,
+    "maxMin": 903,
+    "end": "2027-01-02T07:59:00Z"
    },
-   "name": "Dallas/Ft Worth International"
+   "name": "Harry Reid International"
+  },
+  "SAN": {
+   "groundStop": {
+    "reason": "thunderstorms",
+    "end": "2027-01-01T22:45:00Z"
+   },
+   "name": "San Diego-Lindbergh Field"
   }
  }
 }
