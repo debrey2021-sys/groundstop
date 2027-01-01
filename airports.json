@@ -1,14 +1,14 @@
 {
- "fetchedAt": "2026-12-31T18:59:14.018Z",
+ "fetchedAt": "2027-01-01T00:04:33.709Z",
  "airports": {
-  "SAN": {
+  "LAS": {
    "groundDelay": {
     "reason": "wind",
-    "avgMin": 39,
-    "maxMin": 105,
-    "end": "2026-12-31T21:59:00Z"
+    "avgMin": 49,
+    "maxMin": 210,
+    "end": "2027-01-01T03:59:00Z"
    },
-   "name": "San Diego-Lindbergh Field"
+   "name": "Harry Reid International"
   }
  }
 }
