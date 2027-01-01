@@ -1,13 +1,14 @@
 {
- "fetchedAt": "2027-01-01T06:35:25.566Z",
+ "fetchedAt": "2027-01-01T15:19:17.724Z",
  "airports": {
-  "IDA": {
-   "closure": {
-    "text": "!IDA 01/008 IDA AD AP CLSD EXC 15MIN \rPPR 118.5 2701010323-2701011400",
-    "start": "2027-01-01T03:23:00Z",
-    "end": "2027-01-01T14:00:00Z"
+  "DFW": {
+   "departureDelay": {
+    "reason": "RWY:Construction",
+    "min": "16 minutes",
+    "max": "30 minutes",
+    "trend": "increasing"
    },
-   "name": "Fanning Field"
+   "name": "Dallas/Ft Worth International"
   }
  }
 }
