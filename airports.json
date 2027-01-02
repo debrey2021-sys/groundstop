@@ -1,15 +1,6 @@
 {
- "fetchedAt": "2027-01-02T02:13:52.276Z",
+ "fetchedAt": "2027-01-02T02:15:04.179Z",
  "airports": {
-  "ASE": {
-   "departureDelay": {
-    "reason": "WX:Wind",
-    "min": "1 hour and 1 minute",
-    "max": "1 hour and 15 minutes",
-    "trend": "increasing"
-   },
-   "name": "Aspen-Pitkin Co/Sardy Field"
-  },
   "FLL": {
    "groundStop": {
     "reason": "other",
