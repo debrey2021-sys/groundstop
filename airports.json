@@ -1,43 +1,4 @@
 {
- "fetchedAt": "2027-01-02T02:15:04.179Z",
- "airports": {
-  "FLL": {
-   "groundStop": {
-    "reason": "other",
-    "end": "2027-01-02T03:30:00Z"
-   },
-   "name": "Fort Lauderdale/Hollywood International"
-  },
-  "LAS": {
-   "groundDelay": {
-    "reason": "wind",
-    "avgMin": 274,
-    "maxMin": 903,
-    "end": "2027-01-02T07:59:00Z"
-   },
-   "name": "Harry Reid International"
-  },
-  "MIA": {
-   "departureDelay": {
-    "reason": "VOL:Volume",
-    "min": "16 minutes",
-    "max": "30 minutes",
-    "trend": "increasing"
-   },
-   "name": "Miami International"
-  },
-  "SAN": {
-   "groundStop": {
-    "reason": "wind",
-    "end": "2027-01-02T03:00:00Z"
-   },
-   "groundDelay": {
-    "reason": "thunderstorms",
-    "avgMin": 101,
-    "maxMin": 818,
-    "end": "2027-01-02T06:59:00Z"
-   },
-   "name": "San Diego-Lindbergh Field"
-  }
- }
+ "fetchedAt": "2027-01-02T09:11:44.086Z",
+ "airports": {}
 }
